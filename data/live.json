@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:54:43.508Z",
+  "generatedAt": "2026-12-31T19:27:45.622Z",
   "source": "GitHub REST API (search + repos)",
   "since": "2025-12-31",
   "risingFetchedAt": "2026-12-31T00:57:50.693Z",
@@ -12,8 +12,8 @@
     "openai/evals": {
       "fullName": "openai/evals",
       "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
-      "stars": 20043,
-      "forks": 3166,
+      "stars": 20045,
+      "forks": 3167,
       "language": "Python",
       "pushedAt": "2026-12-22T01:02:54Z",
       "createdAt": "2023-01-23T20:51:04Z",
@@ -27,7 +27,7 @@
     "EleutherAI/lm-evaluation-harness": {
       "fullName": "EleutherAI/lm-evaluation-harness",
       "description": "A framework for few-shot evaluation of language models.",
-      "stars": 14792,
+      "stars": 14795,
       "forks": 4082,
       "language": "Python",
       "pushedAt": "2026-12-21T14:44:09Z",
@@ -41,28 +41,28 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 1806
+      "openIssues": 1809
     },
     "UKGovernmentBEIS/inspect_ai": {
       "fullName": "UKGovernmentBEIS/inspect_ai",
       "description": "Inspect: A framework for large language model evaluations",
-      "stars": 3727,
-      "forks": 1232,
+      "stars": 3731,
+      "forks": 1233,
       "language": "Python",
-      "pushedAt": "2026-12-31T04:09:44Z",
+      "pushedAt": "2026-12-31T18:56:42Z",
       "createdAt": "2023-11-14T14:53:11Z",
       "topics": [],
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 605
+      "openIssues": 608
     },
     "huggingface/lighteval": {
       "fullName": "huggingface/lighteval",
       "description": "Lighteval is your all-in-one toolkit for evaluating LLMs across multiple backends",
-      "stars": 2626,
-      "forks": 686,
+      "stars": 2627,
+      "forks": 685,
       "language": "Python",
       "pushedAt": "2026-11-18T00:35:15Z",
       "createdAt": "2024-01-26T13:15:39Z",
@@ -81,8 +81,8 @@
     "open-compass/opencompass": {
       "fullName": "open-compass/opencompass",
       "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
-      "stars": 7735,
-      "forks": 986,
+      "stars": 7737,
+      "forks": 987,
       "language": "Python",
       "pushedAt": "2026-12-31T07:04:13Z",
       "createdAt": "2023-06-15T12:42:58Z",
@@ -97,13 +97,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 322
+      "openIssues": 324
     },
     "SWE-bench/SWE-bench": {
       "fullName": "SWE-bench/SWE-bench",
       "description": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
-      "stars": 6389,
-      "forks": 1106,
+      "stars": 6391,
+      "forks": 1108,
       "language": "Python",
       "pushedAt": "2026-09-18T05:08:56Z",
       "createdAt": "2023-10-04T01:22:46Z",
@@ -116,7 +116,7 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 131
+      "openIssues": 132
     },
     "web-arena-x/webarena": {
       "fullName": "web-arena-x/webarena",
@@ -174,7 +174,7 @@
     "harbor-framework/terminal-bench-1": {
       "fullName": "harbor-framework/terminal-bench-1",
       "description": "A benchmark for LLMs on complicated tasks in the terminal",
-      "stars": 2642,
+      "stars": 2643,
       "forks": 576,
       "language": "Python",
       "pushedAt": "2026-07-11T05:19:08Z",
@@ -189,8 +189,8 @@
     "xlang-ai/OSWorld": {
       "fullName": "xlang-ai/OSWorld",
       "description": "[NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
-      "stars": 3348,
-      "forks": 631,
+      "stars": 3349,
+      "forks": 634,
       "language": "Python",
       "pushedAt": "2026-12-27T19:12:48Z",
       "createdAt": "2023-10-16T01:49:13Z",
@@ -208,12 +208,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 99
+      "openIssues": 102
     },
     "vibrantlabsai/ragas": {
       "fullName": "vibrantlabsai/ragas",
       "description": "Supercharge Your LLM Application Evaluations 🚀",
-      "stars": 16738,
+      "stars": 16737,
       "forks": 2009,
       "language": "Python",
       "pushedAt": "2026-11-14T03:06:20Z",
@@ -232,7 +232,7 @@
     "truera/trulens": {
       "fullName": "truera/trulens",
       "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
-      "stars": 3740,
+      "stars": 3741,
       "forks": 459,
       "language": "Python",
       "pushedAt": "2026-12-27T21:04:16Z",
@@ -272,7 +272,7 @@
       "fullName": "volcano-sh/volcano",
       "description": "A Cloud Native Batch System (Project under CNCF)",
       "stars": 6194,
-      "forks": 1728,
+      "forks": 1729,
       "language": "Go",
       "pushedAt": "2026-12-31T02:33:53Z",
       "createdAt": "2019-03-14T09:47:29Z",
@@ -290,7 +290,7 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1171
+      "openIssues": 1175
     },
     "kubernetes-sigs/kueue": {
       "fullName": "kubernetes-sigs/kueue",
@@ -298,7 +298,7 @@
       "stars": 3310,
       "forks": 1026,
       "language": "Go",
-      "pushedAt": "2026-12-31T11:36:28Z",
+      "pushedAt": "2026-12-31T13:22:23Z",
       "createdAt": "2022-02-16T05:52:19Z",
       "topics": [
         "k8s",
@@ -309,13 +309,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1048
+      "openIssues": 1042
     },
     "kubeflow/trainer": {
       "fullName": "kubeflow/trainer",
       "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
-      "stars": 2320,
-      "forks": 1209,
+      "stars": 2322,
+      "forks": 1211,
       "language": "Go",
       "pushedAt": "2026-12-30T02:41:26Z",
       "createdAt": "2017-06-28T18:38:14Z",
@@ -333,15 +333,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 460
+      "openIssues": 459
     },
     "skypilot-org/skypilot": {
       "fullName": "skypilot-org/skypilot",
       "description": "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.",
       "stars": 11030,
-      "forks": 1448,
+      "forks": 1450,
       "language": "Python",
-      "pushedAt": "2026-12-31T09:21:42Z",
+      "pushedAt": "2026-12-31T15:54:44Z",
       "createdAt": "2021-08-11T23:32:15Z",
       "topics": [
         "cloud-computing",
@@ -362,7 +362,7 @@
     "NVIDIA/nccl": {
       "fullName": "NVIDIA/nccl",
       "description": "Optimized primitives for collective multi-GPU communication",
-      "stars": 5335,
+      "stars": 5336,
       "forks": 1541,
       "language": "C++",
       "pushedAt": "2026-12-23T22:56:28Z",
@@ -394,7 +394,7 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 126
+      "openIssues": 125
     },
     "ROCm/rccl": {
       "fullName": "ROCm/rccl",
@@ -414,7 +414,7 @@
     "linux-rdma/rdma-core": {
       "fullName": "linux-rdma/rdma-core",
       "description": "RDMA core userspace libraries and daemons",
-      "stars": 2465,
+      "stars": 2466,
       "forks": 949,
       "language": "C",
       "pushedAt": "2026-12-30T17:29:13Z",
@@ -432,15 +432,15 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 10
+      "openIssues": 11
     },
     "ray-project/ray": {
       "fullName": "ray-project/ray",
       "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
-      "stars": 44664,
-      "forks": 8502,
+      "stars": 44666,
+      "forks": 8503,
       "language": "Python",
-      "pushedAt": "2026-12-31T06:19:50Z",
+      "pushedAt": "2026-12-31T17:35:00Z",
       "createdAt": "2016-10-25T19:38:30Z",
       "topics": [
         "data-science",
@@ -456,7 +456,7 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 4153
+      "openIssues": 4156
     },
     "Netflix/metaflow": {
       "fullName": "Netflix/metaflow",
@@ -480,15 +480,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 685
+      "openIssues": 686
     },
     "dask/dask": {
       "fullName": "dask/dask",
       "description": "Parallel computing with task scheduling",
-      "stars": 13989,
-      "forks": 2157,
+      "stars": 13988,
+      "forks": 2160,
       "language": "Python",
-      "pushedAt": "2026-12-31T00:01:57Z",
+      "pushedAt": "2026-12-31T18:21:30Z",
       "createdAt": "2015-01-04T18:50:00Z",
       "topics": [
         "dask",
@@ -509,9 +509,9 @@
       "fullName": "NVIDIA/gpu-operator",
       "description": "NVIDIA GPU Operator creates, configures, and manages GPUs in Kubernetes",
       "stars": 3025,
-      "forks": 619,
+      "forks": 620,
       "language": "Go",
-      "pushedAt": "2026-12-31T09:11:05Z",
+      "pushedAt": "2026-12-31T15:57:12Z",
       "createdAt": "2019-02-26T22:56:06Z",
       "topics": [
         "cuda",
@@ -523,7 +523,7 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 136
+      "openIssues": 137
     },
     "NVIDIA/DCGM": {
       "fullName": "NVIDIA/DCGM",
@@ -567,7 +567,7 @@
     "huggingface/datatrove": {
       "fullName": "huggingface/datatrove",
       "description": "Freeing data processing from scripting madness by providing a set of platform-agnostic customizable pipeline processing blocks.",
-      "stars": 3494,
+      "stars": 3496,
       "forks": 338,
       "language": "Python",
       "pushedAt": "2026-12-29T00:06:06Z",
@@ -582,7 +582,7 @@
     "allenai/dolma": {
       "fullName": "allenai/dolma",
       "description": "Data and tools for generating and inspecting OLMo pre-training data. ",
-      "stars": 1580,
+      "stars": 1581,
       "forks": 208,
       "language": "Python",
       "pushedAt": "2026-08-24T23:21:57Z",
@@ -606,7 +606,7 @@
       "stars": 1981,
       "forks": 408,
       "language": "Python",
-      "pushedAt": "2026-12-31T00:46:52Z",
+      "pushedAt": "2026-12-31T19:20:19Z",
       "createdAt": "2024-03-14T20:41:51Z",
       "topics": [
         "data",
@@ -630,7 +630,7 @@
       "stars": 7375,
       "forks": 519,
       "language": "Python",
-      "pushedAt": "2026-12-31T09:48:31Z",
+      "pushedAt": "2026-12-31T14:23:44Z",
       "createdAt": "2023-08-01T09:16:41Z",
       "topics": [
         "data",
@@ -646,15 +646,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 302
+      "openIssues": 300
     },
     "NVIDIA/Megatron-LM": {
       "fullName": "NVIDIA/Megatron-LM",
       "description": "Framework for distributed pre-training and post-training of generative AI models.",
-      "stars": 18943,
-      "forks": 4946,
+      "stars": 18947,
+      "forks": 4947,
       "language": "Python",
-      "pushedAt": "2026-12-31T08:16:59Z",
+      "pushedAt": "2026-12-31T13:22:55Z",
       "createdAt": "2019-03-21T16:15:52Z",
       "topics": [
         "distributed-training",
@@ -670,12 +670,12 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 2646
+      "openIssues": 2645
     },
     "pytorch/torchtitan": {
       "fullName": "pytorch/torchtitan",
       "description": "A PyTorch native platform for training generative AI models",
-      "stars": 6145,
+      "stars": 6146,
       "forks": 1187,
       "language": "Python",
       "pushedAt": "2026-12-31T11:35:22Z",
@@ -685,15 +685,15 @@
       "archived": false,
       "fork": false,
       "license": "BSD-3-Clause",
-      "openIssues": 681
+      "openIssues": 684
     },
     "deepspeedai/DeepSpeed": {
       "fullName": "deepspeedai/DeepSpeed",
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
-      "stars": 43531,
-      "forks": 5167,
+      "stars": 43532,
+      "forks": 5168,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:34:25Z",
+      "pushedAt": "2026-12-31T12:14:53Z",
       "createdAt": "2020-01-23T18:35:18Z",
       "topics": [
         "billion-parameters",
@@ -709,15 +709,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1633
+      "openIssues": 1630
     },
     "unslothai/unsloth": {
       "fullName": "unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "stars": 86141,
-      "forks": 8090,
+      "stars": 86229,
+      "forks": 8096,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:49:56Z",
+      "pushedAt": "2026-12-31T19:23:13Z",
       "createdAt": "2023-11-29T16:50:09Z",
       "topics": [
         "agent",
@@ -733,13 +733,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1119
+      "openIssues": 1131
     },
     "axolotl-ai-cloud/axolotl": {
       "fullName": "axolotl-ai-cloud/axolotl",
       "description": "Go ahead and axolotl questions",
-      "stars": 12838,
-      "forks": 1521,
+      "stars": 12839,
+      "forks": 1520,
       "language": "Python",
       "pushedAt": "2026-12-28T15:22:24Z",
       "createdAt": "2023-04-14T04:25:47Z",
@@ -756,10 +756,10 @@
     "hiyouga/LlamaFactory": {
       "fullName": "hiyouga/LlamaFactory",
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
-      "stars": 76759,
+      "stars": 76760,
       "forks": 9518,
       "language": "Python",
-      "pushedAt": "2026-12-31T04:49:59Z",
+      "pushedAt": "2026-12-31T14:53:17Z",
       "createdAt": "2023-05-28T10:09:12Z",
       "topics": [
         "agent",
@@ -781,7 +781,7 @@
       "fullName": "huggingface/peft",
       "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
       "stars": 22091,
-      "forks": 2785,
+      "forks": 2782,
       "language": "Python",
       "pushedAt": "2026-12-23T11:48:36Z",
       "createdAt": "2022-11-25T03:51:09Z",
@@ -804,8 +804,8 @@
     "verl-project/verl": {
       "fullName": "verl-project/verl",
       "description": "verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework ",
-      "stars": 24713,
-      "forks": 5190,
+      "stars": 24718,
+      "forks": 5194,
       "language": "Python",
       "pushedAt": "2026-12-31T08:15:25Z",
       "createdAt": "2024-10-31T06:11:15Z",
@@ -814,13 +814,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1969
+      "openIssues": 1987
     },
     "OpenRLHF/OpenRLHF": {
       "fullName": "OpenRLHF/OpenRLHF",
       "description": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
-      "stars": 10251,
-      "forks": 1110,
+      "stars": 10252,
+      "forks": 1111,
       "language": "Python",
       "pushedAt": "2026-12-31T01:01:07Z",
       "createdAt": "2023-07-30T02:20:13Z",
@@ -838,22 +838,22 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 528
+      "openIssues": 539
     },
     "huggingface/trl": {
       "fullName": "huggingface/trl",
       "description": "Train transformer language models with reinforcement learning.",
-      "stars": 20134,
-      "forks": 3252,
+      "stars": 20137,
+      "forks": 3253,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:04:54Z",
+      "pushedAt": "2026-12-31T12:52:40Z",
       "createdAt": "2020-03-27T10:54:55Z",
       "topics": [],
       "url": "https://github.com/huggingface/trl",
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 295
+      "openIssues": 297
     },
     "NovaSky-AI/SkyRL": {
       "fullName": "skyrl-project/SkyRL",
@@ -861,22 +861,22 @@
       "stars": 2650,
       "forks": 550,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:05:39Z",
+      "pushedAt": "2026-12-31T19:19:57Z",
       "createdAt": "2025-04-22T17:33:31Z",
       "topics": [],
       "url": "https://github.com/skyrl-project/SkyRL",
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 717
+      "openIssues": 713
     },
     "areal-project/AReaL": {
       "fullName": "areal-project/AReaL",
       "description": "The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.",
       "stars": 5999,
-      "forks": 726,
+      "forks": 728,
       "language": "Python",
-      "pushedAt": "2026-12-31T09:13:49Z",
+      "pushedAt": "2026-12-31T16:30:51Z",
       "createdAt": "2025-02-24T07:23:43Z",
       "topics": [
         "agent",
@@ -892,12 +892,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 305
+      "openIssues": 307
     },
     "rllm-org/rllm": {
       "fullName": "rllm-org/rllm",
       "description": "Democratizing Reinforcement Learning for LLMs",
-      "stars": 5971,
+      "stars": 5973,
       "forks": 667,
       "language": "Python",
       "pushedAt": "2026-12-18T03:05:31Z",
@@ -921,7 +921,7 @@
     "firecracker-microvm/firecracker": {
       "fullName": "firecracker-microvm/firecracker",
       "description": "Secure and fast microVMs for serverless computing.",
-      "stars": 38832,
+      "stars": 38839,
       "forks": 2843,
       "language": "Rust",
       "pushedAt": "2026-12-28T16:54:15Z",
@@ -945,7 +945,7 @@
     "e2b-dev/E2B": {
       "fullName": "e2b-dev/E2B",
       "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
-      "stars": 15444,
+      "stars": 15447,
       "forks": 1258,
       "language": "Python",
       "pushedAt": "2026-12-29T20:48:48Z",
@@ -969,8 +969,8 @@
     "Farama-Foundation/Gymnasium": {
       "fullName": "Farama-Foundation/Gymnasium",
       "description": "A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym)",
-      "stars": 12976,
-      "forks": 1604,
+      "stars": 12977,
+      "forks": 1605,
       "language": "Python",
       "pushedAt": "2026-12-28T12:33:58Z",
       "createdAt": "2022-09-08T01:58:05Z",
@@ -993,7 +993,7 @@
     "QwenLM/Qwen3": {
       "fullName": "QwenLM/Qwen3",
       "description": "Qwen3 is the large language model series developed by Qwen team, Alibaba Group.",
-      "stars": 27849,
+      "stars": 27850,
       "forks": 2130,
       "language": "Python",
       "pushedAt": "2026-01-09T03:05:47Z",
@@ -1023,7 +1023,7 @@
     "deepseek-ai/DeepSeek-V3": {
       "fullName": "deepseek-ai/DeepSeek-V3",
       "description": "",
-      "stars": 105097,
+      "stars": 105094,
       "forks": 16744,
       "language": "Python",
       "pushedAt": "2025-08-28T03:24:37Z",
@@ -1038,7 +1038,7 @@
     "google-deepmind/gemma": {
       "fullName": "google-deepmind/gemma",
       "description": "Gemma open-weight LLM library, from Google DeepMind",
-      "stars": 5989,
+      "stars": 5990,
       "forks": 1099,
       "language": "Python",
       "pushedAt": "2026-12-24T09:51:30Z",
@@ -1053,7 +1053,7 @@
     "QwenLM/Qwen3-VL": {
       "fullName": "QwenLM/Qwen3-VL",
       "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.",
-      "stars": 20386,
+      "stars": 20388,
       "forks": 1931,
       "language": "Jupyter Notebook",
       "pushedAt": "2026-01-30T04:47:30Z",
@@ -1092,8 +1092,8 @@
     "openbmb/MiniCPM-V": {
       "fullName": "OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
-      "stars": 27849,
-      "forks": 2186,
+      "stars": 27978,
+      "forks": 2200,
       "language": "Python",
       "pushedAt": "2026-12-31T01:27:37Z",
       "createdAt": "2024-01-29T05:30:33Z",
@@ -1107,13 +1107,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 80
+      "openIssues": 85
     },
     "Dao-AILab/flash-attention": {
       "fullName": "Dao-AILab/flash-attention",
       "description": "Fast and memory-efficient exact attention",
-      "stars": 25493,
-      "forks": 3354,
+      "stars": 25494,
+      "forks": 3353,
       "language": "Python",
       "pushedAt": "2026-12-31T04:29:25Z",
       "createdAt": "2022-05-19T21:22:06Z",
@@ -1122,7 +1122,7 @@
       "archived": false,
       "fork": false,
       "license": "BSD-3-Clause",
-      "openIssues": 1535
+      "openIssues": 1536
     },
     "deepseek-ai/DeepEP": {
       "fullName": "deepseek-ai/DeepEP",
@@ -1190,10 +1190,10 @@
     "huggingface/transformers": {
       "fullName": "huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "stars": 170555,
+      "stars": 170556,
       "forks": 35671,
       "language": "Python",
-      "pushedAt": "2026-12-31T00:15:20Z",
+      "pushedAt": "2026-12-31T17:19:18Z",
       "createdAt": "2018-10-29T13:56:00Z",
       "topics": [
         "audio",
@@ -1209,13 +1209,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1253
+      "openIssues": 1237
     },
     "huggingface/tokenizers": {
       "fullName": "huggingface/tokenizers",
       "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
-      "stars": 11462,
-      "forks": 1354,
+      "stars": 11463,
+      "forks": 1355,
       "language": "Rust",
       "pushedAt": "2026-12-29T13:16:55Z",
       "createdAt": "2019-11-01T17:52:20Z",
@@ -1232,13 +1232,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 257
+      "openIssues": 258
     },
     "ml-explore/mlx": {
       "fullName": "ml-explore/mlx",
       "description": "MLX: An array framework for Apple silicon",
-      "stars": 29696,
-      "forks": 2620,
+      "stars": 29700,
+      "forks": 2624,
       "language": "C++",
       "pushedAt": "2026-12-31T04:48:11Z",
       "createdAt": "2023-11-28T23:33:45Z",
@@ -1249,15 +1249,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 121
+      "openIssues": 124
     },
     "vllm-project/vllm": {
       "fullName": "vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "stars": 99956,
-      "forks": 27100,
+      "stars": 99965,
+      "forks": 27106,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:23:13Z",
+      "pushedAt": "2026-12-31T19:21:01Z",
       "createdAt": "2023-02-09T11:23:20Z",
       "topics": [
         "amd",
@@ -1273,15 +1273,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 15003
+      "openIssues": 15041
     },
     "sgl-project/sglang": {
       "fullName": "sgl-project/sglang",
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
-      "stars": 40352,
-      "forks": 12204,
+      "stars": 40355,
+      "forks": 12209,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:31:55Z",
+      "pushedAt": "2026-12-31T19:17:48Z",
       "createdAt": "2024-01-08T04:15:52Z",
       "topics": [
         "attention",
@@ -1297,15 +1297,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 10009
+      "openIssues": 10027
     },
     "NVIDIA/TensorRT-LLM": {
       "fullName": "NVIDIA/TensorRT-LLM",
       "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
-      "stars": 15426,
-      "forks": 3118,
+      "stars": 15428,
+      "forks": 3121,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:48:37Z",
+      "pushedAt": "2026-12-31T18:41:38Z",
       "createdAt": "2023-08-16T17:14:27Z",
       "topics": [
         "blackwell",
@@ -1319,13 +1319,13 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 2334
+      "openIssues": 2356
     },
     "InternLM/lmdeploy": {
       "fullName": "InternLM/lmdeploy",
       "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
-      "stars": 8190,
-      "forks": 860,
+      "stars": 8191,
+      "forks": 861,
       "language": "Python",
       "pushedAt": "2026-12-31T10:44:13Z",
       "createdAt": "2023-06-15T12:38:06Z",
@@ -1343,15 +1343,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 925
+      "openIssues": 924
     },
     "ggml-org/llama.cpp": {
       "fullName": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
-      "stars": 141402,
-      "forks": 28206,
+      "stars": 141433,
+      "forks": 28224,
       "language": "C++",
-      "pushedAt": "2026-12-31T11:44:46Z",
+      "pushedAt": "2026-12-31T18:25:38Z",
       "createdAt": "2023-03-10T18:58:00Z",
       "topics": [
         "ggml"
@@ -1360,15 +1360,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 3599
+      "openIssues": 3611
     },
     "ollama/ollama": {
       "fullName": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 192026,
-      "forks": 20032,
+      "stars": 192045,
+      "forks": 20041,
       "language": "Go",
-      "pushedAt": "2026-12-31T04:38:00Z",
+      "pushedAt": "2026-12-31T19:22:21Z",
       "createdAt": "2023-06-26T19:39:32Z",
       "topics": [
         "deepseek",
@@ -1384,13 +1384,13 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 5299
+      "openIssues": 5314
     },
     "ml-explore/mlx-lm": {
       "fullName": "ml-explore/mlx-lm",
       "description": "Run LLMs with MLX",
-      "stars": 8131,
-      "forks": 1356,
+      "stars": 8136,
+      "forks": 1355,
       "language": "Python",
       "pushedAt": "2026-12-17T04:38:29Z",
       "createdAt": "2025-03-11T16:38:30Z",
@@ -1407,10 +1407,10 @@
     "LMCache/LMCache": {
       "fullName": "LMCache/LMCache",
       "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
-      "stars": 12729,
+      "stars": 12731,
       "forks": 2389,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:43:15Z",
+      "pushedAt": "2026-12-31T16:20:09Z",
       "createdAt": "2024-05-28T21:06:04Z",
       "topics": [
         "amd",
@@ -1426,15 +1426,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1316
+      "openIssues": 1310
     },
     "ai-dynamo/dynamo": {
       "fullName": "ai-dynamo/dynamo",
       "description": "A Datacenter Scale Distributed Inference Serving Framework",
-      "stars": 8807,
-      "forks": 2103,
+      "stars": 8808,
+      "forks": 2104,
       "language": "Rust",
-      "pushedAt": "2026-12-31T11:17:57Z",
+      "pushedAt": "2026-12-31T19:18:15Z",
       "createdAt": "2025-03-03T18:40:07Z",
       "topics": [
         "diffusion",
@@ -1450,12 +1450,12 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 2277
+      "openIssues": 2287
     },
     "llm-d/llm-d": {
       "fullName": "llm-d/llm-d",
       "description": "State of the art inference performance with modern accelerators on Kubernetes",
-      "stars": 5576,
+      "stars": 5579,
       "forks": 1033,
       "language": "Python",
       "pushedAt": "2026-12-30T21:53:47Z",
@@ -1474,15 +1474,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 281
+      "openIssues": 283
     },
     "flashinfer-ai/flashinfer": {
       "fullName": "flashinfer-ai/flashinfer",
       "description": "FlashInfer: Kernel Library for LLM Serving",
-      "stars": 7204,
-      "forks": 2084,
+      "stars": 7205,
+      "forks": 2086,
       "language": "Cuda",
-      "pushedAt": "2026-12-31T09:04:04Z",
+      "pushedAt": "2026-12-31T14:21:46Z",
       "createdAt": "2023-07-22T00:29:04Z",
       "topics": [
         "attention",
@@ -1498,13 +1498,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 2262
+      "openIssues": 2278
     },
     "vllm-project/llm-compressor": {
       "fullName": "vllm-project/llm-compressor",
       "description": "State-of-the-art LLM compression, built for production inference with vLLM",
       "stars": 4064,
-      "forks": 801,
+      "forks": 802,
       "language": "Python",
       "pushedAt": "2026-12-29T17:37:52Z",
       "createdAt": "2024-06-20T20:13:34Z",
@@ -1516,30 +1516,30 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 256
+      "openIssues": 258
     },
     "NVIDIA/Model-Optimizer": {
       "fullName": "NVIDIA/Model-Optimizer",
       "description": "A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It compresses deep learning models for downstream deployment frameworks like TensorRT-LLM, TensorRT, vLLM, etc. to optimize inference speed.",
-      "stars": 5898,
-      "forks": 910,
+      "stars": 5900,
+      "forks": 911,
       "language": "Python",
-      "pushedAt": "2026-12-31T10:20:23Z",
+      "pushedAt": "2026-12-31T19:22:25Z",
       "createdAt": "2024-04-23T19:00:54Z",
       "topics": [],
       "url": "https://github.com/NVIDIA/Model-Optimizer",
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 732
+      "openIssues": 733
     },
     "BerriAI/litellm": {
       "fullName": "BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "stars": 66466,
-      "forks": 14591,
+      "stars": 66475,
+      "forks": 14597,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:49:24Z",
+      "pushedAt": "2026-12-31T19:22:35Z",
       "createdAt": "2023-07-27T00:09:52Z",
       "topics": [
         "ai-gateway",
@@ -1555,7 +1555,7 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 6562
+      "openIssues": 6595
     },
     "triton-inference-server/server": {
       "fullName": "triton-inference-server/server",
@@ -1607,8 +1607,8 @@
     "kserve/kserve": {
       "fullName": "kserve/kserve",
       "description": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
-      "stars": 6361,
-      "forks": 1895,
+      "stars": 6362,
+      "forks": 1897,
       "language": "Go",
       "pushedAt": "2026-12-30T14:06:39Z",
       "createdAt": "2019-03-27T21:14:14Z",
@@ -1626,13 +1626,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 438
+      "openIssues": 442
     },
     "langchain-ai/langgraph": {
       "fullName": "langchain-ai/langgraph",
       "description": "Build resilient agents.",
-      "stars": 47061,
-      "forks": 8224,
+      "stars": 47065,
+      "forks": 8221,
       "language": "Python",
       "pushedAt": "2026-12-31T10:45:15Z",
       "createdAt": "2023-08-09T18:33:12Z",
@@ -1655,10 +1655,10 @@
     "openai/openai-agents-python": {
       "fullName": "openai/openai-agents-python",
       "description": "A lightweight, powerful framework for multi-agent workflows",
-      "stars": 31709,
+      "stars": 31714,
       "forks": 5347,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:24:18Z",
+      "pushedAt": "2026-12-31T13:56:55Z",
       "createdAt": "2025-03-11T03:42:36Z",
       "topics": [
         "agents",
@@ -1673,13 +1673,13 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 6
+      "openIssues": 7
     },
     "huggingface/smolagents": {
       "fullName": "huggingface/smolagents",
       "description": "🤗 smolagents: a barebones library for agents that think in code.",
-      "stars": 31067,
-      "forks": 3414,
+      "stars": 31069,
+      "forks": 3409,
       "language": "Python",
       "pushedAt": "2026-12-29T18:33:57Z",
       "createdAt": "2024-12-05T11:28:04Z",
@@ -1688,13 +1688,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 665
+      "openIssues": 666
     },
     "deepseek-ai/deepseek-harness": {
       "fullName": "deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 303232,
-      "forks": 38234,
+      "stars": 303347,
+      "forks": 38243,
       "language": "TypeScript",
       "pushedAt": "2026-12-29T13:05:22Z",
       "createdAt": "2026-08-13T11:56:32Z",
@@ -1714,7 +1714,7 @@
       "fullName": "microsoft/LLMLingua",
       "description": "[EMNLP'23, ACL'24] To speed up LLMs' inference and enhance LLM's perceive of key information, compress the prompt and KV-Cache, which achieves up to 20x compression with minimal performance loss. ",
       "stars": 7189,
-      "forks": 488,
+      "forks": 489,
       "language": "Python",
       "pushedAt": "2026-11-30T16:45:51Z",
       "createdAt": "2023-07-07T06:26:00Z",
@@ -1728,10 +1728,10 @@
     "headroomlabs-ai/headroom": {
       "fullName": "headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "stars": 82843,
-      "forks": 6601,
+      "stars": 82857,
+      "forks": 6604,
       "language": "Python",
-      "pushedAt": "2026-12-31T07:35:29Z",
+      "pushedAt": "2026-12-31T17:22:34Z",
       "createdAt": "2026-01-07T19:58:51Z",
       "topics": [
         "agent",
@@ -1747,13 +1747,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 381
+      "openIssues": 384
     },
     "mem0ai/mem0": {
       "fullName": "mem0ai/mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-      "stars": 71215,
-      "forks": 8548,
+      "stars": 71227,
+      "forks": 8547,
       "language": "Python",
       "pushedAt": "2026-12-30T11:55:40Z",
       "createdAt": "2023-06-20T08:58:36Z",
@@ -1771,12 +1771,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1343
+      "openIssues": 1342
     },
     "letta-ai/letta": {
       "fullName": "letta-ai/letta",
       "description": "Build stateful agents: AI that can learn and self-improve over time.",
-      "stars": 25877,
+      "stars": 25879,
       "forks": 2703,
       "language": "",
       "pushedAt": "2026-10-18T22:28:04Z",
@@ -1796,10 +1796,10 @@
     "getzep/graphiti": {
       "fullName": "getzep/graphiti",
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
-      "stars": 34078,
-      "forks": 3554,
+      "stars": 34085,
+      "forks": 3553,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:29:49Z",
+      "pushedAt": "2026-12-31T16:03:56Z",
       "createdAt": "2024-08-08T22:08:30Z",
       "topics": [
         "agents",
@@ -1811,15 +1811,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 621
+      "openIssues": 624
     },
     "thedotmack/claude-mem": {
       "fullName": "thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "stars": 124741,
-      "forks": 11072,
+      "stars": 124784,
+      "forks": 11080,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T11:34:46Z",
+      "pushedAt": "2026-12-31T19:19:51Z",
       "createdAt": "2025-08-31T20:50:03Z",
       "topics": [
         "ai",
@@ -1835,13 +1835,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 130
+      "openIssues": 126
     },
     "anthropics/skills": {
       "fullName": "anthropics/skills",
       "description": "Public repository for Agent Skills",
-      "stars": 213924,
-      "forks": 24964,
+      "stars": 214014,
+      "forks": 24982,
       "language": "Python",
       "pushedAt": "2026-12-22T19:50:01Z",
       "createdAt": "2025-09-22T15:53:31Z",
@@ -1852,13 +1852,13 @@
       "archived": false,
       "fork": false,
       "license": "",
-      "openIssues": 1695
+      "openIssues": 1697
     },
     "modelcontextprotocol/servers": {
       "fullName": "modelcontextprotocol/servers",
       "description": "Model Context Protocol Reference Servers",
-      "stars": 93336,
-      "forks": 12118,
+      "stars": 93337,
+      "forks": 12120,
       "language": "TypeScript",
       "pushedAt": "2026-12-31T05:07:41Z",
       "createdAt": "2024-11-19T01:10:17Z",
@@ -1867,13 +1867,13 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 6
+      "openIssues": 7
     },
     "microsoft/playwright-mcp": {
       "fullName": "microsoft/playwright-mcp",
       "description": "Playwright MCP server",
-      "stars": 41709,
-      "forks": 3722,
+      "stars": 41718,
+      "forks": 3724,
       "language": "TypeScript",
       "pushedAt": "2026-12-28T21:48:33Z",
       "createdAt": "2025-03-21T17:48:36Z",
@@ -1890,8 +1890,8 @@
     "browser-use/browser-use": {
       "fullName": "browser-use/browser-use",
       "description": "Stealth browser infrastructure for AI agents.",
-      "stars": 124750,
-      "forks": 14046,
+      "stars": 124768,
+      "forks": 14045,
       "language": "Python",
       "pushedAt": "2026-12-28T19:28:53Z",
       "createdAt": "2024-10-31T16:00:56Z",
@@ -1909,15 +1909,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 548
+      "openIssues": 546
     },
     "github/github-mcp-server": {
       "fullName": "github/github-mcp-server",
       "description": "GitHub's official MCP Server",
-      "stars": 35664,
-      "forks": 5670,
+      "stars": 35671,
+      "forks": 5671,
       "language": "Go",
-      "pushedAt": "2026-12-31T05:51:50Z",
+      "pushedAt": "2026-12-31T16:24:34Z",
       "createdAt": "2025-03-04T16:42:04Z",
       "topics": [
         "github",
@@ -1933,10 +1933,10 @@
     "google/gvisor": {
       "fullName": "gvisor/gvisor",
       "description": "Application Kernel for Containers",
-      "stars": 20481,
-      "forks": 2191,
+      "stars": 20480,
+      "forks": 2190,
       "language": "Go",
-      "pushedAt": "2026-12-31T00:40:51Z",
+      "pushedAt": "2026-12-31T18:13:09Z",
       "createdAt": "2018-04-26T21:28:49Z",
       "topics": [
         "cncf",
@@ -1981,10 +1981,10 @@
     "microsandbox/microsandbox": {
       "fullName": "superradcompany/microsandbox",
       "description": "🧱 local and cloud microVM for AI agents",
-      "stars": 9673,
+      "stars": 9683,
       "forks": 614,
       "language": "Rust",
-      "pushedAt": "2026-12-31T11:41:10Z",
+      "pushedAt": "2026-12-31T18:52:31Z",
       "createdAt": "2024-10-03T15:57:38Z",
       "topics": [
         "agent-sandbox",
@@ -2000,15 +2000,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 294
+      "openIssues": 297
     },
     "temporalio/temporal": {
       "fullName": "temporalio/temporal",
       "description": "Temporal service",
-      "stars": 25365,
-      "forks": 2247,
+      "stars": 25366,
+      "forks": 2248,
       "language": "Go",
-      "pushedAt": "2026-12-31T11:34:47Z",
+      "pushedAt": "2026-12-31T19:01:30Z",
       "createdAt": "2019-10-16T22:15:35Z",
       "topics": [
         "cronjob-scheduler",
@@ -2024,15 +2024,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 1160
+      "openIssues": 1166
     },
     "inngest/inngest": {
       "fullName": "inngest/inngest",
       "description": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-      "stars": 6173,
+      "stars": 6174,
       "forks": 433,
       "language": "Go",
-      "pushedAt": "2026-12-31T11:26:37Z",
+      "pushedAt": "2026-12-31T18:28:56Z",
       "createdAt": "2021-06-07T18:26:33Z",
       "topics": [
         "cli",
@@ -2053,10 +2053,10 @@
     "restatedev/restate": {
       "fullName": "restatedev/restate",
       "description": "Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD.",
-      "stars": 4904,
+      "stars": 4903,
       "forks": 280,
       "language": "Rust",
-      "pushedAt": "2026-12-30T15:48:31Z",
+      "pushedAt": "2026-12-31T12:39:51Z",
       "createdAt": "2023-01-04T15:03:32Z",
       "topics": [
         "async-await",
@@ -2077,8 +2077,8 @@
     "microsoft/autogen": {
       "fullName": "microsoft/autogen",
       "description": "A programming framework for agentic AI",
-      "stars": 62032,
-      "forks": 9488,
+      "stars": 62031,
+      "forks": 9489,
       "language": "Python",
       "pushedAt": "2026-11-12T10:19:36Z",
       "createdAt": "2023-08-18T11:43:45Z",
@@ -2101,10 +2101,10 @@
     "crewAIInc/crewAI": {
       "fullName": "crewAIInc/crewAI",
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-      "stars": 62434,
+      "stars": 62438,
       "forks": 9725,
       "language": "Python",
-      "pushedAt": "2026-12-31T10:41:01Z",
+      "pushedAt": "2026-12-31T16:48:46Z",
       "createdAt": "2023-10-27T03:26:59Z",
       "topics": [
         "agents",
@@ -2117,13 +2117,13 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 2040
+      "openIssues": 2039
     },
     "camel-ai/camel": {
       "fullName": "camel-ai/camel",
       "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
-      "stars": 18175,
-      "forks": 2203,
+      "stars": 18176,
+      "forks": 2202,
       "language": "Python",
       "pushedAt": "2026-12-30T11:57:20Z",
       "createdAt": "2023-03-17T21:41:54Z",
@@ -2141,27 +2141,27 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 776
+      "openIssues": 777
     },
     "anomalyco/opencode": {
       "fullName": "anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 238176,
-      "forks": 33064,
+      "stars": 238302,
+      "forks": 33087,
       "language": "Rust",
-      "pushedAt": "2026-12-31T11:47:18Z",
+      "pushedAt": "2026-12-31T19:11:14Z",
       "createdAt": "2025-04-30T20:08:00Z",
       "topics": [],
       "url": "https://github.com/anomalyco/opencode",
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 3841
+      "openIssues": 3820
     },
     "cline/cline": {
       "fullName": "cline/cline",
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-      "stars": 72465,
+      "stars": 72473,
       "forks": 8302,
       "language": "TypeScript",
       "pushedAt": "2026-12-30T21:24:23Z",
@@ -2171,13 +2171,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1942
+      "openIssues": 1920
     },
     "aaif-goose/goose": {
       "fullName": "aaif-goose/goose",
       "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-      "stars": 58419,
-      "forks": 6872,
+      "stars": 58431,
+      "forks": 6873,
       "language": "Rust",
       "pushedAt": "2026-12-29T00:26:35Z",
       "createdAt": "2024-08-23T19:03:36Z",
@@ -2191,13 +2191,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 749
+      "openIssues": 751
     },
     "OpenHands/OpenHands": {
       "fullName": "OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stars": 96756,
-      "forks": 13056,
+      "stars": 96784,
+      "forks": 13058,
       "language": "TypeScript",
       "pushedAt": "2026-12-31T00:37:59Z",
       "createdAt": "2024-03-13T03:33:31Z",
@@ -2215,13 +2215,13 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 1567
+      "openIssues": 1572
     },
     "SWE-agent/SWE-agent": {
       "fullName": "SWE-agent/SWE-agent",
       "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024] ",
-      "stars": 21057,
-      "forks": 2309,
+      "stars": 21060,
+      "forks": 2307,
       "language": "Python",
       "pushedAt": "2026-12-21T23:24:58Z",
       "createdAt": "2024-04-02T04:09:47Z",
@@ -2243,8 +2243,8 @@
     "openai/codex": {
       "fullName": "openai/codex",
       "description": "Coding agent that runs in your terminal",
-      "stars": 140800,
-      "forks": 22304,
+      "stars": 140854,
+      "forks": 22321,
       "language": "Rust",
       "pushedAt": "2026-12-28T18:09:12Z",
       "createdAt": "2025-04-13T05:37:54Z",
@@ -2253,13 +2253,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 31843
+      "openIssues": 31879
     },
     "Aider-AI/aider": {
       "fullName": "Aider-AI/aider",
       "description": "aider is AI pair programming in your terminal",
-      "stars": 50658,
-      "forks": 5227,
+      "stars": 50660,
+      "forks": 5228,
       "language": "Python",
       "pushedAt": "2026-05-22T14:02:20Z",
       "createdAt": "2023-05-09T18:57:49Z",
@@ -2277,13 +2277,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 2092
+      "openIssues": 2094
     },
     "langgenius/dify": {
       "fullName": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 164032,
-      "forks": 26074,
+      "stars": 164038,
+      "forks": 26078,
       "language": "Python",
       "pushedAt": "2026-12-31T09:52:14Z",
       "createdAt": "2023-04-12T07:40:24Z",
@@ -2301,12 +2301,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1839
+      "openIssues": 1842
     },
     "coze-dev/coze-studio": {
       "fullName": "coze-dev/coze-studio",
       "description": "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.",
-      "stars": 21880,
+      "stars": 21881,
       "forks": 3142,
       "language": "TypeScript",
       "pushedAt": "2026-07-29T03:18:43Z",
@@ -2330,10 +2330,10 @@
     "n8n-io/n8n": {
       "fullName": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 216119,
-      "forks": 62061,
+      "stars": 216139,
+      "forks": 62067,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T11:50:07Z",
+      "pushedAt": "2026-12-31T14:27:10Z",
       "createdAt": "2019-06-22T09:24:21Z",
       "topics": [
         "ai",
@@ -2354,10 +2354,10 @@
     "langflow-ai/langflow": {
       "fullName": "langflow-ai/langflow",
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "stars": 157612,
+      "stars": 157615,
       "forks": 10592,
       "language": "Python",
-      "pushedAt": "2026-12-31T06:22:22Z",
+      "pushedAt": "2026-12-31T19:22:00Z",
       "createdAt": "2023-02-08T22:28:03Z",
       "topics": [
         "agents",
@@ -2376,10 +2376,10 @@
     "pydantic/pydantic-ai": {
       "fullName": "pydantic/pydantic-ai",
       "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
-      "stars": 22033,
-      "forks": 3678,
+      "stars": 22029,
+      "forks": 3676,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:42:53Z",
+      "pushedAt": "2026-12-31T19:23:13Z",
       "createdAt": "2024-06-21T15:55:04Z",
       "topics": [
         "agent-framework",
@@ -2394,15 +2394,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 3343
+      "openIssues": 3363
     },
     "google/adk-python": {
       "fullName": "google/adk-python",
       "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-      "stars": 22905,
-      "forks": 4676,
+      "stars": 22899,
+      "forks": 4672,
       "language": "Python",
-      "pushedAt": "2026-12-30T22:45:06Z",
+      "pushedAt": "2026-12-31T13:51:45Z",
       "createdAt": "2025-04-01T20:44:40Z",
       "topics": [
         "agent",
@@ -2418,15 +2418,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 881
+      "openIssues": 899
     },
     "mastra-ai/mastra": {
       "fullName": "mastra-ai/mastra",
       "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "stars": 30443,
+      "stars": 30448,
       "forks": 3281,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T08:08:40Z",
+      "pushedAt": "2026-12-31T18:24:47Z",
       "createdAt": "2024-08-06T20:44:31Z",
       "topics": [
         "agents",
@@ -2442,15 +2442,15 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 921
+      "openIssues": 922
     },
     "agno-agi/agno": {
       "fullName": "agno-agi/agno",
       "description": "The proactive agent platform",
-      "stars": 43663,
-      "forks": 6516,
+      "stars": 43666,
+      "forks": 6517,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:49:49Z",
+      "pushedAt": "2026-12-31T19:08:49Z",
       "createdAt": "2022-05-04T15:23:02Z",
       "topics": [
         "agents",
@@ -2463,12 +2463,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 2184
+      "openIssues": 2179
     },
     "microsoft/semantic-kernel": {
       "fullName": "microsoft/semantic-kernel",
       "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
-      "stars": 28925,
+      "stars": 28926,
       "forks": 4951,
       "language": "C#",
       "pushedAt": "2026-12-25T14:45:01Z",
@@ -2489,10 +2489,10 @@
     "infiniflow/ragflow": {
       "fullName": "infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 97433,
-      "forks": 11941,
+      "stars": 97458,
+      "forks": 11951,
       "language": "Go",
-      "pushedAt": "2026-12-31T11:33:58Z",
+      "pushedAt": "2026-12-31T15:01:10Z",
       "createdAt": "2023-12-12T06:13:13Z",
       "topics": [
         "agent-harness",
@@ -2508,15 +2508,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 635
+      "openIssues": 656
     },
     "labring/FastGPT": {
       "fullName": "labring/FastGPT",
       "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
-      "stars": 30259,
+      "stars": 30262,
       "forks": 7381,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T10:24:59Z",
+      "pushedAt": "2026-12-31T14:37:39Z",
       "createdAt": "2023-02-23T16:53:25Z",
       "topics": [
         "agent",
@@ -2532,13 +2532,13 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 114
+      "openIssues": 119
     },
     "run-llama/llama_index": {
       "fullName": "run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
-      "stars": 53424,
-      "forks": 8967,
+      "stars": 53423,
+      "forks": 8970,
       "language": "Python",
       "pushedAt": "2026-12-30T00:48:31Z",
       "createdAt": "2022-11-02T04:24:54Z",
@@ -2556,15 +2556,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 1966
+      "openIssues": 1969
     },
     "deepset-ai/haystack": {
       "fullName": "deepset-ai/haystack",
       "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
-      "stars": 27353,
-      "forks": 3687,
+      "stars": 27356,
+      "forks": 3688,
       "language": "Python",
-      "pushedAt": "2026-12-30T18:49:18Z",
+      "pushedAt": "2026-12-31T14:22:41Z",
       "createdAt": "2019-11-14T09:05:28Z",
       "topics": [
         "agent-framework",
@@ -2580,15 +2580,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 249
+      "openIssues": 252
     },
     "open-webui/open-webui": {
       "fullName": "open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 162585,
+      "stars": 162611,
       "forks": 23543,
       "language": "Svelte",
-      "pushedAt": "2026-12-30T23:05:43Z",
+      "pushedAt": "2026-12-31T17:21:04Z",
       "createdAt": "2023-10-06T22:08:27Z",
       "topics": [
         "ai",
@@ -2604,15 +2604,15 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 326
+      "openIssues": 316
     },
     "LibreChat-AI/LibreChat": {
       "fullName": "LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-      "stars": 48793,
-      "forks": 10056,
+      "stars": 48804,
+      "forks": 10057,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T11:41:54Z",
+      "pushedAt": "2026-12-31T19:20:16Z",
       "createdAt": "2023-02-12T01:06:52Z",
       "topics": [
         "agentic-ai",
@@ -2628,15 +2628,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 856
+      "openIssues": 846
     },
     "Mintplex-Labs/anything-llm": {
       "fullName": "Mintplex-Labs/anything-llm",
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
-      "stars": 69829,
+      "stars": 69835,
       "forks": 7984,
       "language": "JavaScript",
-      "pushedAt": "2026-12-31T05:38:57Z",
+      "pushedAt": "2026-12-31T19:12:50Z",
       "createdAt": "2023-06-04T02:29:14Z",
       "topics": [
         "agent-computer",
@@ -2652,13 +2652,13 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 369
+      "openIssues": 361
     },
     "guardrails-ai/guardrails": {
       "fullName": "guardrails-ai/guardrails",
       "description": "Adding guardrails to large language models.",
-      "stars": 7728,
-      "forks": 779,
+      "stars": 7729,
+      "forks": 778,
       "language": "Python",
       "pushedAt": "2026-12-29T17:23:00Z",
       "createdAt": "2023-01-29T04:11:35Z",
@@ -2678,8 +2678,8 @@
     "NVIDIA-NeMo/Guardrails": {
       "fullName": "NVIDIA-NeMo/Guardrails",
       "description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
-      "stars": 7906,
-      "forks": 988,
+      "stars": 7907,
+      "forks": 989,
       "language": "Python",
       "pushedAt": "2026-12-30T08:24:27Z",
       "createdAt": "2023-04-18T12:32:47Z",
@@ -2697,12 +2697,12 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 342
+      "openIssues": 343
     },
     "meta-llama/PurpleLlama": {
       "fullName": "meta-llama/PurpleLlama",
       "description": "Set of tools to assess and improve LLM security.",
-      "stars": 4550,
+      "stars": 4551,
       "forks": 832,
       "language": "Python",
       "pushedAt": "2026-12-23T05:50:04Z",
@@ -2717,10 +2717,10 @@
     "promptfoo/promptfoo": {
       "fullName": "promptfoo/promptfoo",
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
-      "stars": 29083,
-      "forks": 3234,
+      "stars": 29089,
+      "forks": 3236,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T08:40:18Z",
+      "pushedAt": "2026-12-31T18:53:04Z",
       "createdAt": "2023-04-28T15:48:49Z",
       "topics": [
         "ci",
@@ -2736,13 +2736,13 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 1302
+      "openIssues": 1308
     },
     "NVIDIA/garak": {
       "fullName": "NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
-      "stars": 13814,
-      "forks": 2034,
+      "stars": 13827,
+      "forks": 2039,
       "language": "Python",
       "pushedAt": "2026-12-30T22:33:17Z",
       "createdAt": "2023-05-10T18:52:16Z",
@@ -2757,13 +2757,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 777
+      "openIssues": 785
     },
     "Giskard-AI/giskard-oss": {
       "fullName": "Giskard-AI/giskard-oss",
       "description": "🐢 Open-Source Evaluation & Testing library for LLM Agents",
-      "stars": 6040,
-      "forks": 614,
+      "stars": 6041,
+      "forks": 613,
       "language": "Python",
       "pushedAt": "2026-12-29T09:13:15Z",
       "createdAt": "2022-03-06T21:45:37Z",
@@ -2786,7 +2786,7 @@
     "open-policy-agent/opa": {
       "fullName": "open-policy-agent/opa",
       "description": "Open Policy Agent (OPA) is an open source, general-purpose policy engine.",
-      "stars": 12670,
+      "stars": 12671,
       "forks": 1811,
       "language": "Go",
       "pushedAt": "2026-12-31T06:59:14Z",
@@ -2805,12 +2805,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 280
+      "openIssues": 283
     },
     "cedar-policy/cedar": {
       "fullName": "cedar-policy/cedar",
       "description": "Implementation of the Cedar Policy Language",
-      "stars": 1999,
+      "stars": 2000,
       "forks": 221,
       "language": "Rust",
       "pushedAt": "2026-12-30T22:53:14Z",
@@ -2825,7 +2825,7 @@
     "data-privacy-stack/presidio": {
       "fullName": "data-privacy-stack/presidio",
       "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
-      "stars": 12974,
+      "stars": 12981,
       "forks": 1623,
       "language": "Python",
       "pushedAt": "2026-12-31T07:58:35Z",
@@ -2844,15 +2844,15 @@
       "archived": false,
       "fork": false,
       "license": "MIT",
-      "openIssues": 485
+      "openIssues": 486
     },
     "Tencent/AI-Infra-Guard": {
       "fullName": "Tencent/AI-Infra-Guard",
       "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
-      "stars": 8137,
+      "stars": 8139,
       "forks": 927,
       "language": "Python",
-      "pushedAt": "2026-12-30T09:44:21Z",
+      "pushedAt": "2026-12-31T15:12:17Z",
       "createdAt": "2024-12-25T06:39:30Z",
       "topics": [
         "agent",
@@ -2868,12 +2868,12 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 116
+      "openIssues": 113
     },
     "snyk/agent-scan": {
       "fullName": "snyk/agent-scan",
       "description": "Security scanner for AI agents, MCP servers and agent skills.",
-      "stars": 3420,
+      "stars": 3421,
       "forks": 328,
       "language": "Python",
       "pushedAt": "2026-12-28T16:40:30Z",
@@ -2894,10 +2894,10 @@
     "langfuse/langfuse": {
       "fullName": "langfuse/langfuse",
       "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-      "stars": 39258,
-      "forks": 4572,
+      "stars": 39270,
+      "forks": 4574,
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T10:50:26Z",
+      "pushedAt": "2026-12-31T17:07:16Z",
       "createdAt": "2023-05-18T17:47:09Z",
       "topics": [
         "ai-gateway",
@@ -2913,7 +2913,7 @@
       "archived": false,
       "fork": false,
       "license": "NOASSERTION",
-      "openIssues": 1553
+      "openIssues": 1562
     },
     "Arize-ai/phoenix": {
       "fullName": "Arize-ai/phoenix",
@@ -2921,7 +2921,7 @@
       "stars": 12901,
       "forks": 1469,
       "language": "Python",
-      "pushedAt": "2026-12-31T01:48:00Z",
+      "pushedAt": "2026-12-31T15:28:03Z",
       "createdAt": "2022-11-09T23:44:35Z",
       "topics": [
         "agents",
@@ -2942,10 +2942,10 @@
     "comet-ml/opik": {
       "fullName": "comet-ml/opik",
       "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
-      "stars": 23747,
-      "forks": 2112,
+      "stars": 23749,
+      "forks": 2113,
       "language": "Java",
-      "pushedAt": "2026-12-31T10:57:33Z",
+      "pushedAt": "2026-12-31T18:30:21Z",
       "createdAt": "2023-05-10T12:57:13Z",
       "topics": [
         "evaluation",
@@ -2961,7 +2961,7 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 290
+      "openIssues": 303
     },
     "Helicone/helicone": {
       "fullName": "Helicone/helicone",
@@ -2990,10 +2990,10 @@
     "open-telemetry/opentelemetry-python": {
       "fullName": "open-telemetry/opentelemetry-python",
       "description": "OpenTelemetry Python API and SDK ",
-      "stars": 2778,
-      "forks": 1167,
+      "stars": 2779,
+      "forks": 1166,
       "language": "Python",
-      "pushedAt": "2026-12-31T11:39:21Z",
+      "pushedAt": "2026-12-31T14:35:40Z",
       "createdAt": "2019-05-07T21:13:30Z",
       "topics": [
         "correlationcontext",
@@ -3014,8 +3014,8 @@
     "traceloop/openllmetry": {
       "fullName": "traceloop/openllmetry",
       "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
-      "stars": 7606,
-      "forks": 1282,
+      "stars": 7608,
+      "forks": 1283,
       "language": "Python",
       "pushedAt": "2026-12-30T15:32:25Z",
       "createdAt": "2023-09-02T14:42:59Z",
@@ -3033,15 +3033,15 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 544
+      "openIssues": 545
     },
     "wandb/wandb": {
       "fullName": "wandb/wandb",
       "description": "The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production.",
-      "stars": 11398,
+      "stars": 11399,
       "forks": 954,
       "language": "Python",
-      "pushedAt": "2026-12-31T10:49:12Z",
+      "pushedAt": "2026-12-31T19:02:01Z",
       "createdAt": "2017-03-24T05:46:23Z",
       "topics": [
         "ai",
@@ -3062,10 +3062,10 @@
     "mlflow/mlflow": {
       "fullName": "mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "stars": 30919,
-      "forks": 6880,
+      "stars": 30923,
+      "forks": 6879,
       "language": "Python",
-      "pushedAt": "2026-12-31T09:11:20Z",
+      "pushedAt": "2026-12-31T14:53:42Z",
       "createdAt": "2018-06-05T16:05:58Z",
       "topics": [
         "agentops",
@@ -3086,8 +3086,8 @@
     "confident-ai/deepeval": {
       "fullName": "confident-ai/deepeval",
       "description": "The LLM Evaluation Framework",
-      "stars": 20565,
-      "forks": 2625,
+      "stars": 20566,
+      "forks": 2628,
       "language": "Python",
       "pushedAt": "2026-12-29T08:56:14Z",
       "createdAt": "2023-08-10T05:35:04Z",
@@ -3103,13 +3103,13 @@
       "archived": false,
       "fork": false,
       "license": "Apache-2.0",
-      "openIssues": 1419
+      "openIssues": 1427
     },
     "evidentlyai/evidently": {
       "fullName": "evidentlyai/evidently",
       "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
       "stars": 8190,
-      "forks": 1018,
+      "forks": 1019,
       "language": "Jupyter Notebook",
       "pushedAt": "2026-09-29T08:32:43Z",
       "createdAt": "2020-11-25T15:20:08Z",
@@ -3132,7 +3132,7 @@
     "HumanSignal/label-studio": {
       "fullName": "HumanSignal/label-studio",
       "description": "Label Studio is a multi-type data labeling and annotation tool with standardized output format",
-      "stars": 28955,
+      "stars": 28956,
       "forks": 3848,
       "language": "TypeScript",
       "pushedAt": "2026-12-31T00:06:25Z",
@@ -3184,8 +3184,8 @@
         {
           "fullName": "open-compass/opencompass",
           "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
-          "stars": 7735,
-          "forks": 986,
+          "stars": 7737,
+          "forks": 987,
           "language": "Python",
           "pushedAt": "2026-12-31T07:04:13Z",
           "createdAt": "2023-06-15T12:42:58Z",
@@ -3200,14 +3200,14 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 322,
+          "openIssues": 324,
           "curated": true,
           "group": "framework"
         },
         {
           "fullName": "truera/trulens",
           "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
-          "stars": 3740,
+          "stars": 3741,
           "forks": 459,
           "language": "Python",
           "pushedAt": "2026-12-27T21:04:16Z",
@@ -3233,8 +3233,8 @@
         {
           "fullName": "ifixai-ai/iFixAi",
           "description": "Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this answer in less than 120 seconds.",
-          "stars": 47297,
-          "forks": 1869,
+          "stars": 47296,
+          "forks": 1868,
           "language": "Python",
           "pushedAt": "2026-12-24T09:47:09Z",
           "createdAt": "2026-04-27T13:02:34Z",
@@ -3285,10 +3285,10 @@
         {
           "fullName": "future-agi/future-agi",
           "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-          "stars": 8396,
+          "stars": 8484,
           "forks": 844,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:50:34Z",
+          "pushedAt": "2026-12-31T19:20:00Z",
           "createdAt": "2026-04-23T14:11:31Z",
           "topics": [
             "agent-evaluation",
@@ -3304,7 +3304,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1292,
+          "openIssues": 1202,
           "curated": false,
           "group": "app-eval"
         },
@@ -3333,7 +3333,7 @@
         {
           "fullName": "NousResearch/hermes-agent-self-evolution",
           "description": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
-          "stars": 6187,
+          "stars": 6191,
           "forks": 784,
           "language": "Python",
           "pushedAt": "2026-12-29T05:40:38Z",
@@ -3352,14 +3352,14 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 97,
+          "openIssues": 96,
           "curated": false,
           "group": "framework"
         },
         {
           "fullName": "coze-dev/coze-loop",
           "description": "Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by providing full-lifecycle management capabilities from development, debugging, and evaluation to monitoring.  ",
-          "stars": 5838,
+          "stars": 5837,
           "forks": 809,
           "language": "Go",
           "pushedAt": "2026-11-17T07:00:17Z",
@@ -3385,10 +3385,10 @@
         {
           "fullName": "NVIDIA/SkillEvaluator",
           "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-          "stars": 5223,
-          "forks": 470,
+          "stars": 5293,
+          "forks": 484,
           "language": "Python",
-          "pushedAt": "2026-12-31T06:51:12Z",
+          "pushedAt": "2026-12-31T16:50:00Z",
           "createdAt": "2026-06-24T02:32:26Z",
           "topics": [
             "agent-evaluation",
@@ -3404,7 +3404,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 53,
+          "openIssues": 70,
           "curated": false,
           "group": "benchmark"
         },
@@ -3437,8 +3437,8 @@
         {
           "fullName": "mikutyan4/P-Accept",
           "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-          "stars": 2056,
-          "forks": 123,
+          "stars": 2064,
+          "forks": 124,
           "language": "Python",
           "pushedAt": "2026-12-31T02:28:00Z",
           "createdAt": "2026-12-08T08:20:41Z",
@@ -3456,7 +3456,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 10,
+          "openIssues": 12,
           "curated": false,
           "group": "framework"
         },
@@ -3489,7 +3489,7 @@
         {
           "fullName": "alibaba/skill-up",
           "description": "Evaluate Agent Skills and environments. Evolve Skills with evidence.",
-          "stars": 1604,
+          "stars": 1605,
           "forks": 143,
           "language": "Go",
           "pushedAt": "2026-12-31T10:06:48Z",
@@ -3505,7 +3505,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 38,
+          "openIssues": 39,
           "curated": false,
           "group": "benchmark"
         },
@@ -3513,9 +3513,9 @@
           "fullName": "NVIDIA-NeMo/Gym",
           "description": "Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model",
           "stars": 1470,
-          "forks": 549,
+          "forks": 551,
           "language": "Python",
-          "pushedAt": "2026-12-31T10:24:30Z",
+          "pushedAt": "2026-12-31T19:17:47Z",
           "createdAt": "2025-08-25T21:37:55Z",
           "topics": [
             "agent-evaluation",
@@ -3531,7 +3531,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 2050,
+          "openIssues": 2059,
           "curated": false,
           "group": "benchmark"
         },
@@ -3586,7 +3586,7 @@
           "fullName": "MigoXLab/dingo",
           "description": "Dingo: A Comprehensive AI Data, Model and Application Quality Evaluation Tool",
           "stars": 774,
-          "forks": 91,
+          "forks": 92,
           "language": "Python",
           "pushedAt": "2026-12-31T10:57:42Z",
           "createdAt": "2024-12-24T05:59:24Z",
@@ -3604,7 +3604,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 9,
+          "openIssues": 11,
           "curated": false,
           "group": "app-eval"
         },
@@ -3612,7 +3612,7 @@
           "fullName": "verifywise-ai/verifywise",
           "description": "Complete AI governance and LLM Evals platform with support for EU AI Act, ISO 42001, NIST AI RMF and 20+ more AI frameworks and regulations. Join our Discord channel: https://discord.com/invite/d3k3E4uEpR",
           "stars": 389,
-          "forks": 140,
+          "forks": 139,
           "language": "TypeScript",
           "pushedAt": "2026-12-30T21:44:50Z",
           "createdAt": "2024-08-18T23:02:10Z",
@@ -4109,9 +4109,9 @@
           "fullName": "skypilot-org/skypilot",
           "description": "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.",
           "stars": 11030,
-          "forks": 1448,
+          "forks": 1450,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:21:42Z",
+          "pushedAt": "2026-12-31T15:54:44Z",
           "createdAt": "2021-08-11T23:32:15Z",
           "topics": [
             "cloud-computing",
@@ -4153,14 +4153,14 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 685,
+          "openIssues": 686,
           "curated": true,
           "group": "compute"
         },
         {
           "fullName": "linux-rdma/rdma-core",
           "description": "RDMA core userspace libraries and daemons",
-          "stars": 2465,
+          "stars": 2466,
           "forks": 949,
           "language": "C",
           "pushedAt": "2026-12-30T17:29:13Z",
@@ -4178,7 +4178,7 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 10,
+          "openIssues": 11,
           "curated": true,
           "group": "network"
         },
@@ -4211,8 +4211,8 @@
         {
           "fullName": "deepseek-ai/3FS",
           "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-          "stars": 13107,
-          "forks": 1382,
+          "stars": 13115,
+          "forks": 1383,
           "language": "C++",
           "pushedAt": "2026-12-31T08:36:53Z",
           "createdAt": "2025-02-27T13:36:53Z",
@@ -4227,7 +4227,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 281,
+          "openIssues": 282,
           "curated": false,
           "group": "network"
         },
@@ -4235,7 +4235,7 @@
           "fullName": "cupy/cupy",
           "description": "NumPy & SciPy for GPU",
           "stars": 12484,
-          "forks": 1209,
+          "forks": 1211,
           "language": "Python",
           "pushedAt": "2026-12-29T01:35:41Z",
           "createdAt": "2016-11-01T09:54:45Z",
@@ -4253,15 +4253,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 746,
+          "openIssues": 752,
           "curated": false,
           "group": "network"
         },
         {
           "fullName": "kvcache-ai/Mooncake",
           "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
-          "stars": 7403,
-          "forks": 1765,
+          "stars": 7404,
+          "forks": 1767,
           "language": "C++",
           "pushedAt": "2026-12-31T11:19:47Z",
           "createdAt": "2024-06-25T05:21:05Z",
@@ -4279,7 +4279,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1556,
+          "openIssues": 1568,
           "curated": false,
           "group": "network"
         },
@@ -4305,17 +4305,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 25,
+          "openIssues": 26,
           "curated": false,
           "group": "gpu-ops"
         },
         {
           "fullName": "SchedMD/slurm",
           "description": "Slurm: A Highly Scalable Workload Manager",
-          "stars": 4626,
+          "stars": 4627,
           "forks": 933,
           "language": "C",
-          "pushedAt": "2026-12-31T05:12:37Z",
+          "pushedAt": "2026-12-31T18:13:48Z",
           "createdAt": "2011-06-20T16:15:51Z",
           "topics": [
             "slurm",
@@ -4334,9 +4334,9 @@
           "fullName": "pytorch/rl",
           "description": "A modular, primitive-first, python-first PyTorch library for Reinforcement Learning.",
           "stars": 3671,
-          "forks": 591,
+          "forks": 592,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:57:36Z",
+          "pushedAt": "2026-12-31T18:06:15Z",
           "createdAt": "2022-02-01T17:17:36Z",
           "topics": [
             "ai",
@@ -4352,7 +4352,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 471,
+          "openIssues": 490,
           "curated": false,
           "group": "compute"
         },
@@ -4362,7 +4362,7 @@
           "stars": 3595,
           "forks": 277,
           "language": "Rust",
-          "pushedAt": "2026-12-31T11:36:16Z",
+          "pushedAt": "2026-12-31T14:29:42Z",
           "createdAt": "2023-12-21T03:43:49Z",
           "topics": [
             "apache-iceberg",
@@ -4378,7 +4378,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 375,
+          "openIssues": 374,
           "curated": false,
           "group": "compute"
         },
@@ -4386,9 +4386,9 @@
           "fullName": "nextflow-io/nextflow",
           "description": "A workflow language for data-driven computational pipelines",
           "stars": 3564,
-          "forks": 837,
+          "forks": 838,
           "language": "Groovy",
-          "pushedAt": "2026-12-31T04:38:20Z",
+          "pushedAt": "2026-12-31T16:14:16Z",
           "createdAt": "2013-03-27T11:17:33Z",
           "topics": [
             "aws",
@@ -4533,7 +4533,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 821,
+          "openIssues": 820,
           "curated": false,
           "group": "compute"
         },
@@ -4541,9 +4541,9 @@
           "fullName": "dstackai/dstack",
           "description": "A unified orchestration layer for AI workloads on heterogeneous accelerators. It standardizes how data-center operators and cloud tenants manage compute, run training, and deploy serverless inference on GPU clouds, Kubernetes, VMs or bare-metal clusters.",
           "stars": 2361,
-          "forks": 303,
+          "forks": 304,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:05:28Z",
+          "pushedAt": "2026-12-31T17:06:26Z",
           "createdAt": "2022-01-04T10:29:46Z",
           "topics": [
             "agent-skills",
@@ -4559,7 +4559,7 @@
           "archived": false,
           "fork": false,
           "license": "MPL-2.0",
-          "openIssues": 100,
+          "openIssues": 102,
           "curated": false,
           "group": "scheduling"
         },
@@ -4613,7 +4613,7 @@
         {
           "fullName": "utkuozdemir/nvidia_gpu_exporter",
           "description": "Nvidia GPU exporter for prometheus using nvidia-smi binary OR using NVML",
-          "stars": 1622,
+          "stars": 1623,
           "forks": 161,
           "language": "Go",
           "pushedAt": "2026-12-30T05:00:16Z",
@@ -5334,10 +5334,10 @@
         {
           "fullName": "hiyouga/LlamaFactory",
           "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
-          "stars": 76759,
+          "stars": 76760,
           "forks": 9518,
           "language": "Python",
-          "pushedAt": "2026-12-31T04:49:59Z",
+          "pushedAt": "2026-12-31T14:53:17Z",
           "createdAt": "2023-05-28T10:09:12Z",
           "topics": [
             "agent",
@@ -5360,10 +5360,10 @@
         {
           "fullName": "NVIDIA/Megatron-LM",
           "description": "Framework for distributed pre-training and post-training of generative AI models.",
-          "stars": 18943,
-          "forks": 4946,
+          "stars": 18947,
+          "forks": 4947,
           "language": "Python",
-          "pushedAt": "2026-12-31T08:16:59Z",
+          "pushedAt": "2026-12-31T13:22:55Z",
           "createdAt": "2019-03-21T16:15:52Z",
           "topics": [
             "distributed-training",
@@ -5379,15 +5379,15 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 2646,
+          "openIssues": 2645,
           "curated": true,
           "group": "pretrain"
         },
         {
           "fullName": "Farama-Foundation/Gymnasium",
           "description": "A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym)",
-          "stars": 12976,
-          "forks": 1604,
+          "stars": 12977,
+          "forks": 1605,
           "language": "Python",
           "pushedAt": "2026-12-28T12:33:58Z",
           "createdAt": "2022-09-08T01:58:05Z",
@@ -5412,8 +5412,8 @@
         {
           "fullName": "axolotl-ai-cloud/axolotl",
           "description": "Go ahead and axolotl questions",
-          "stars": 12838,
-          "forks": 1521,
+          "stars": 12839,
+          "forks": 1520,
           "language": "Python",
           "pushedAt": "2026-12-28T15:22:24Z",
           "createdAt": "2023-04-14T04:25:47Z",
@@ -5432,7 +5432,7 @@
         {
           "fullName": "rllm-org/rllm",
           "description": "Democratizing Reinforcement Learning for LLMs",
-          "stars": 5971,
+          "stars": 5973,
           "forks": 667,
           "language": "Python",
           "pushedAt": "2026-12-18T03:05:31Z",
@@ -5461,7 +5461,7 @@
           "stars": 1981,
           "forks": 408,
           "language": "Python",
-          "pushedAt": "2026-12-31T00:46:52Z",
+          "pushedAt": "2026-12-31T19:23:39Z",
           "createdAt": "2024-03-14T20:41:51Z",
           "topics": [
             "data",
@@ -5484,7 +5484,7 @@
         {
           "fullName": "ymcui/Chinese-LLaMA-Alpaca",
           "description": "中文LLaMA&Alpaca大语言模型+本地CPU/GPU训练部署 (Chinese LLaMA & Alpaca LLMs)",
-          "stars": 18908,
+          "stars": 18907,
           "forks": 1826,
           "language": "Python",
           "pushedAt": "2026-04-19T00:58:05Z",
@@ -5510,10 +5510,10 @@
         {
           "fullName": "modelscope/ms-swift",
           "description": "ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron, Transformers, vLLM or SGLang — from a single GPU to multi-node clusters.(AAAI 2025).",
-          "stars": 16396,
+          "stars": 16397,
           "forks": 1919,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:51:42Z",
+          "pushedAt": "2026-12-31T16:58:11Z",
           "createdAt": "2023-08-01T15:06:39Z",
           "topics": [
             "auto-research",
@@ -5529,7 +5529,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 680,
+          "openIssues": 677,
           "curated": false,
           "group": "rl"
         },
@@ -5562,8 +5562,8 @@
         {
           "fullName": "OpenPipe/ART",
           "description": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!",
-          "stars": 10983,
-          "forks": 1039,
+          "stars": 10985,
+          "forks": 1040,
           "language": "Python",
           "pushedAt": "2026-12-18T20:53:31Z",
           "createdAt": "2025-03-10T18:25:47Z",
@@ -5614,7 +5614,7 @@
         {
           "fullName": "Gen-Verse/OpenClaw-RL",
           "description": "OpenClaw-RL: Train any agent simply by talking",
-          "stars": 5768,
+          "stars": 5769,
           "forks": 612,
           "language": "Python",
           "pushedAt": "2026-05-23T04:17:31Z",
@@ -5766,7 +5766,7 @@
           "fullName": "Farama-Foundation/PettingZoo",
           "description": "A standard API for multi-agent reinforcement learning environments, with popular reference environments and related utilities",
           "stars": 3580,
-          "forks": 596,
+          "forks": 597,
           "language": "Python",
           "pushedAt": "2026-12-29T23:10:56Z",
           "createdAt": "2020-01-20T03:41:08Z",
@@ -5784,7 +5784,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 47,
+          "openIssues": 49,
           "curated": false,
           "group": "env"
         },
@@ -5792,7 +5792,7 @@
           "fullName": "argilla-io/distilabel",
           "description": "Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.",
           "stars": 3506,
-          "forks": 277,
+          "forks": 276,
           "language": "Python",
           "pushedAt": "2026-12-21T23:38:31Z",
           "createdAt": "2023-10-16T14:12:33Z",
@@ -5895,7 +5895,7 @@
           "fullName": "whitecircle/halo",
           "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
           "stars": 2766,
-          "forks": 1409,
+          "forks": 1408,
           "language": "Python",
           "pushedAt": "2026-12-28T18:29:13Z",
           "createdAt": "2026-08-26T13:49:24Z",
@@ -5921,7 +5921,7 @@
           "fullName": "Farama-Foundation/Minigrid",
           "description": "Simple and easily configurable grid world environments for reinforcement learning",
           "stars": 2564,
-          "forks": 704,
+          "forks": 703,
           "language": "Python",
           "pushedAt": "2026-12-29T22:49:11Z",
           "createdAt": "2017-12-13T16:22:37Z",
@@ -6871,8 +6871,8 @@
         {
           "fullName": "huggingface/tokenizers",
           "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
-          "stars": 11462,
-          "forks": 1354,
+          "stars": 11463,
+          "forks": 1355,
           "language": "Rust",
           "pushedAt": "2026-12-29T13:16:55Z",
           "createdAt": "2019-11-01T17:52:20Z",
@@ -6889,7 +6889,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 257,
+          "openIssues": 258,
           "curated": true,
           "group": "library"
         },
@@ -6922,7 +6922,7 @@
         {
           "fullName": "lucidrains/vit-pytorch",
           "description": "Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch",
-          "stars": 25612,
+          "stars": 25610,
           "forks": 3490,
           "language": "Python",
           "pushedAt": "2026-12-24T03:11:37Z",
@@ -6945,7 +6945,7 @@
         {
           "fullName": "haotian-liu/LLaVA",
           "description": "[NeurIPS'23 Oral] Visual Instruction Tuning (LLaVA) built towards GPT-4V level capabilities and beyond.",
-          "stars": 25104,
+          "stars": 25105,
           "forks": 2768,
           "language": "Python",
           "pushedAt": "2024-08-12T09:52:38Z",
@@ -6971,7 +6971,7 @@
         {
           "fullName": "QwenLM/Qwen",
           "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Group.",
-          "stars": 22253,
+          "stars": 22254,
           "forks": 2027,
           "language": "Python",
           "pushedAt": "2026-03-05T13:55:17Z",
@@ -7010,15 +7010,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 294,
+          "openIssues": 295,
           "curated": false,
           "group": "library"
         },
         {
           "fullName": "web-infra-dev/midscene",
           "description": "Use the UI like a user. E2E testing in natural language.",
-          "stars": 16156,
-          "forks": 1272,
+          "stars": 16196,
+          "forks": 1278,
           "language": "TypeScript",
           "pushedAt": "2026-12-30T12:16:48Z",
           "createdAt": "2024-07-23T04:03:50Z",
@@ -7145,7 +7145,7 @@
           "stars": 7108,
           "forks": 597,
           "language": "Python",
-          "pushedAt": "2026-12-30T12:18:55Z",
+          "pushedAt": "2026-12-31T17:55:34Z",
           "createdAt": "2026-05-06T17:43:05Z",
           "topics": [
             "agent",
@@ -7161,7 +7161,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 302,
+          "openIssues": 301,
           "curated": false,
           "group": "base"
         },
@@ -7188,8 +7188,8 @@
         {
           "fullName": "Neywa-Labs/mlx-vlm",
           "description": "MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.",
-          "stars": 6060,
-          "forks": 1022,
+          "stars": 6061,
+          "forks": 1024,
           "language": "Python",
           "pushedAt": "2026-12-28T09:01:08Z",
           "createdAt": "2024-04-16T15:10:12Z",
@@ -7207,7 +7207,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 321,
+          "openIssues": 325,
           "curated": false,
           "group": "multimodal"
         },
@@ -7240,10 +7240,10 @@
         {
           "fullName": "nano-muse/nanoMuse",
           "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
-          "stars": 5174,
-          "forks": 669,
+          "stars": 5190,
+          "forks": 671,
           "language": "Kotlin",
-          "pushedAt": "2026-12-31T03:23:44Z",
+          "pushedAt": "2026-12-31T18:38:16Z",
           "createdAt": "2026-09-23T06:13:06Z",
           "topics": [
             "agent-skills",
@@ -7259,7 +7259,7 @@
           "archived": false,
           "fork": false,
           "license": "GPL-3.0",
-          "openIssues": 278,
+          "openIssues": 252,
           "curated": false,
           "group": "multimodal"
         },
@@ -7345,7 +7345,7 @@
           "stars": 2627,
           "forks": 614,
           "language": "C++",
-          "pushedAt": "2026-12-31T06:31:40Z",
+          "pushedAt": "2026-12-31T14:29:36Z",
           "createdAt": "2020-09-17T18:58:41Z",
           "topics": [
             "accelerated-computing",
@@ -7361,17 +7361,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 2014,
+          "openIssues": 2016,
           "curated": false,
           "group": "kernels"
         },
         {
           "fullName": "flagos-ai/FlagGems",
           "description": "FlagGems is an operator library for large language models implemented in the Triton Language.",
-          "stars": 1203,
-          "forks": 728,
+          "stars": 1204,
+          "forks": 729,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:42:00Z",
+          "pushedAt": "2026-12-31T14:25:23Z",
           "createdAt": "2024-03-21T02:04:53Z",
           "topics": [
             "pytorch",
@@ -7382,7 +7382,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 2014,
+          "openIssues": 2023,
           "curated": false,
           "group": "kernels"
         },
@@ -8038,10 +8038,10 @@
         {
           "fullName": "vllm-project/vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "stars": 99956,
-          "forks": 27100,
+          "stars": 99965,
+          "forks": 27106,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:23:13Z",
+          "pushedAt": "2026-12-31T19:24:01Z",
           "createdAt": "2023-02-09T11:23:20Z",
           "topics": [
             "amd",
@@ -8057,17 +8057,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 15003,
+          "openIssues": 15040,
           "curated": true,
           "group": "engine"
         },
         {
           "fullName": "BerriAI/litellm",
           "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-          "stars": 66466,
-          "forks": 14591,
+          "stars": 66475,
+          "forks": 14597,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:51:26Z",
+          "pushedAt": "2026-12-31T19:22:35Z",
           "createdAt": "2023-07-27T00:09:52Z",
           "topics": [
             "ai-gateway",
@@ -8083,17 +8083,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 6561,
+          "openIssues": 6595,
           "curated": true,
           "group": "gateway"
         },
         {
           "fullName": "NVIDIA/TensorRT-LLM",
           "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
-          "stars": 15426,
-          "forks": 3118,
+          "stars": 15428,
+          "forks": 3121,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:48:37Z",
+          "pushedAt": "2026-12-31T18:41:38Z",
           "createdAt": "2023-08-16T17:14:27Z",
           "topics": [
             "blackwell",
@@ -8107,7 +8107,7 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 2334,
+          "openIssues": 2356,
           "curated": true,
           "group": "engine"
         },
@@ -8140,10 +8140,10 @@
         {
           "fullName": "LMCache/LMCache",
           "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
-          "stars": 12729,
+          "stars": 12731,
           "forks": 2389,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:43:15Z",
+          "pushedAt": "2026-12-31T16:20:09Z",
           "createdAt": "2024-05-28T21:06:04Z",
           "topics": [
             "amd",
@@ -8159,15 +8159,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1316,
+          "openIssues": 1310,
           "curated": true,
           "group": "kv"
         },
         {
           "fullName": "InternLM/lmdeploy",
           "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
-          "stars": 8190,
-          "forks": 860,
+          "stars": 8191,
+          "forks": 861,
           "language": "Python",
           "pushedAt": "2026-12-31T10:44:13Z",
           "createdAt": "2023-06-15T12:38:06Z",
@@ -8185,17 +8185,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 925,
+          "openIssues": 924,
           "curated": true,
           "group": "engine"
         },
         {
           "fullName": "flashinfer-ai/flashinfer",
           "description": "FlashInfer: Kernel Library for LLM Serving",
-          "stars": 7204,
-          "forks": 2084,
+          "stars": 7205,
+          "forks": 2086,
           "language": "Cuda",
-          "pushedAt": "2026-12-31T09:04:04Z",
+          "pushedAt": "2026-12-31T14:21:46Z",
           "createdAt": "2023-07-22T00:29:04Z",
           "topics": [
             "attention",
@@ -8211,15 +8211,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 2262,
+          "openIssues": 2278,
           "curated": true,
           "group": "accel"
         },
         {
           "fullName": "kserve/kserve",
           "description": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
-          "stars": 6361,
-          "forks": 1895,
+          "stars": 6362,
+          "forks": 1897,
           "language": "Go",
           "pushedAt": "2026-12-30T14:06:39Z",
           "createdAt": "2019-03-27T21:14:14Z",
@@ -8237,7 +8237,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 438,
+          "openIssues": 442,
           "curated": true,
           "group": "gateway"
         },
@@ -8245,7 +8245,7 @@
           "fullName": "vllm-project/llm-compressor",
           "description": "State-of-the-art LLM compression, built for production inference with vLLM",
           "stars": 4064,
-          "forks": 801,
+          "forks": 802,
           "language": "Python",
           "pushedAt": "2026-12-29T17:37:52Z",
           "createdAt": "2024-06-20T20:13:34Z",
@@ -8257,17 +8257,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 256,
+          "openIssues": 258,
           "curated": true,
           "group": "accel"
         },
         {
           "fullName": "Ebony-Vinyl/dsh-our-free-model",
           "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-          "stars": 103682,
+          "stars": 103787,
           "forks": 3052,
           "language": "JavaScript",
-          "pushedAt": "2026-12-31T11:07:35Z",
+          "pushedAt": "2026-12-31T19:10:50Z",
           "createdAt": "2026-09-24T16:17:19Z",
           "topics": [
             "ai-agents",
@@ -8283,17 +8283,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 31,
+          "openIssues": 34,
           "curated": false,
           "group": "gateway"
         },
         {
           "fullName": "cheaper-inference/OmniRoute",
           "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-          "stars": 98236,
-          "forks": 15782,
+          "stars": 98385,
+          "forks": 15801,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:44:47Z",
+          "pushedAt": "2026-12-31T17:19:18Z",
           "createdAt": "2026-02-13T12:38:31Z",
           "topics": [
             "a2a",
@@ -8309,17 +8309,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 378,
+          "openIssues": 279,
           "curated": false,
           "group": "gateway"
         },
         {
           "fullName": "QuantumNous/new-api",
           "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-          "stars": 54487,
+          "stars": 54497,
           "forks": 13340,
           "language": "Go",
-          "pushedAt": "2026-12-31T09:26:04Z",
+          "pushedAt": "2026-12-31T19:23:44Z",
           "createdAt": "2023-11-10T19:33:36Z",
           "topics": [
             "ai-gateway",
@@ -8335,15 +8335,15 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 1329,
+          "openIssues": 1325,
           "curated": false,
           "group": "gateway"
         },
         {
           "fullName": "AlexsJones/llmfit",
           "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-          "stars": 42224,
-          "forks": 2797,
+          "stars": 42238,
+          "forks": 2798,
           "language": "Rust",
           "pushedAt": "2026-12-31T07:21:19Z",
           "createdAt": "2026-02-15T16:11:31Z",
@@ -8366,8 +8366,8 @@
         {
           "fullName": "mozilla-ai/llamafile",
           "description": "Distribute and run LLMs with a single file.",
-          "stars": 27029,
-          "forks": 1695,
+          "stars": 27033,
+          "forks": 1696,
           "language": "C++",
           "pushedAt": "2026-12-31T00:29:45Z",
           "createdAt": "2023-09-10T21:12:32Z",
@@ -8392,10 +8392,10 @@
         {
           "fullName": "different-ai/openwork",
           "description": "The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)",
-          "stars": 24941,
-          "forks": 2571,
+          "stars": 24948,
+          "forks": 2573,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T09:48:35Z",
+          "pushedAt": "2026-12-31T19:25:12Z",
           "createdAt": "2026-01-14T01:39:31Z",
           "topics": [
             "ai-agent",
@@ -8411,15 +8411,15 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 444,
+          "openIssues": 445,
           "curated": false,
           "group": "local"
         },
         {
           "fullName": "MODSetter/SurfSense",
           "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
-          "stars": 17727,
-          "forks": 1771,
+          "stars": 17751,
+          "forks": 1773,
           "language": "Python",
           "pushedAt": "2026-12-30T01:47:40Z",
           "createdAt": "2024-07-30T23:00:09Z",
@@ -8437,14 +8437,14 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 70,
+          "openIssues": 71,
           "curated": false,
           "group": "local"
         },
         {
           "fullName": "Lightning-AI/litgpt",
           "description": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
-          "stars": 13810,
+          "stars": 13811,
           "forks": 1584,
           "language": "Python",
           "pushedAt": "2026-12-09T20:13:39Z",
@@ -8469,7 +8469,7 @@
         {
           "fullName": "MakazhanAlpamys/Soup",
           "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-          "stars": 11491,
+          "stars": 11493,
           "forks": 1896,
           "language": "Python",
           "pushedAt": "2026-12-25T21:00:38Z",
@@ -8495,10 +8495,10 @@
         {
           "fullName": "jesdga95/basalt",
           "description": "Local inference engine optimized for NVIDIA Blackwell",
-          "stars": 11334,
-          "forks": 1988,
+          "stars": 11413,
+          "forks": 2004,
           "language": "C++",
-          "pushedAt": "2026-12-31T11:42:42Z",
+          "pushedAt": "2026-12-31T18:18:59Z",
           "createdAt": "2026-10-06T22:17:02Z",
           "topics": [
             "blackwell",
@@ -8512,7 +8512,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 615,
+          "openIssues": 572,
           "curated": false,
           "group": "local"
         },
@@ -8543,7 +8543,7 @@
           "fullName": "bentoml/BentoML",
           "description": "The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!",
           "stars": 9001,
-          "forks": 1109,
+          "forks": 1114,
           "language": "Python",
           "pushedAt": "2026-12-10T01:31:09Z",
           "createdAt": "2019-04-02T01:39:27Z",
@@ -8561,7 +8561,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 366,
+          "openIssues": 371,
           "curated": false,
           "group": "engine"
         },
@@ -8591,8 +8591,8 @@
         {
           "fullName": "incoai/splash",
           "description": "A local inference engine for Apple silicon, built around the model.",
-          "stars": 5429,
-          "forks": 615,
+          "stars": 5510,
+          "forks": 617,
           "language": "C++",
           "pushedAt": "2026-12-28T10:57:12Z",
           "createdAt": "2026-09-18T20:01:48Z",
@@ -8608,7 +8608,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 472,
+          "openIssues": 480,
           "curated": false,
           "group": "accel"
         },
@@ -8634,15 +8634,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 284,
+          "openIssues": 287,
           "curated": false,
           "group": "accel"
         },
         {
           "fullName": "mw00/project-maya",
           "description": "Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA, AMD & Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux & Windows.",
-          "stars": 4616,
-          "forks": 713,
+          "stars": 4621,
+          "forks": 715,
           "language": "C++",
           "pushedAt": "2026-12-31T03:22:02Z",
           "createdAt": "2026-10-06T22:55:13Z",
@@ -8660,14 +8660,14 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 564,
+          "openIssues": 580,
           "curated": false,
           "group": "accel"
         },
         {
           "fullName": "syv-ai/HyperQwen",
           "description": "Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s single-user (381 when the answer quotes the prompt), ~1,035 tok/s at 64 concurrent, 150k-262k context. vLLM patches, requant pipeline, benchmarks.",
-          "stars": 2906,
+          "stars": 2907,
           "forks": 373,
           "language": "Python",
           "pushedAt": "2026-12-14T08:40:09Z",
@@ -8693,8 +8693,8 @@
         {
           "fullName": "ShinMegamiBoson/lookatmyquant",
           "description": "Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors",
-          "stars": 1620,
-          "forks": 125,
+          "stars": 1630,
+          "forks": 126,
           "language": "Python",
           "pushedAt": "2026-12-24T13:10:31Z",
           "createdAt": "2026-10-31T17:40:04Z",
@@ -9559,8 +9559,8 @@
         {
           "fullName": "anthropics/skills",
           "description": "Public repository for Agent Skills",
-          "stars": 213924,
-          "forks": 24964,
+          "stars": 214015,
+          "forks": 24983,
           "language": "Python",
           "pushedAt": "2026-12-22T19:50:01Z",
           "createdAt": "2025-09-22T15:53:31Z",
@@ -9571,15 +9571,41 @@
           "archived": false,
           "fork": false,
           "license": "",
-          "openIssues": 1695,
+          "openIssues": 1697,
           "curated": true,
           "group": "skills"
         },
         {
+          "fullName": "thedotmack/claude-mem",
+          "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+          "stars": 124784,
+          "forks": 11080,
+          "language": "TypeScript",
+          "pushedAt": "2026-12-31T19:19:51Z",
+          "createdAt": "2025-08-31T20:50:03Z",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "ai-memory",
+            "anthropic",
+            "artificial-intelligence",
+            "chromadb",
+            "claude",
+            "claude-agent-sdk"
+          ],
+          "url": "https://github.com/thedotmack/claude-mem",
+          "archived": false,
+          "fork": false,
+          "license": "Apache-2.0",
+          "openIssues": 126,
+          "curated": true,
+          "group": "memory"
+        },
+        {
           "fullName": "browser-use/browser-use",
           "description": "Stealth browser infrastructure for AI agents.",
-          "stars": 124750,
-          "forks": 14046,
+          "stars": 124769,
+          "forks": 14045,
           "language": "Python",
           "pushedAt": "2026-12-28T19:28:53Z",
           "createdAt": "2024-10-31T16:00:56Z",
@@ -9597,43 +9623,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 548,
+          "openIssues": 546,
           "curated": true,
           "group": "tools"
         },
         {
-          "fullName": "thedotmack/claude-mem",
-          "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-          "stars": 124743,
-          "forks": 11072,
-          "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:34:46Z",
-          "createdAt": "2025-08-31T20:50:03Z",
-          "topics": [
-            "ai",
-            "ai-agents",
-            "ai-memory",
-            "anthropic",
-            "artificial-intelligence",
-            "chromadb",
-            "claude",
-            "claude-agent-sdk"
-          ],
-          "url": "https://github.com/thedotmack/claude-mem",
-          "archived": false,
-          "fork": false,
-          "license": "Apache-2.0",
-          "openIssues": 130,
-          "curated": true,
-          "group": "memory"
-        },
-        {
           "fullName": "headroomlabs-ai/headroom",
           "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-          "stars": 82843,
-          "forks": 6601,
+          "stars": 82857,
+          "forks": 6604,
           "language": "Python",
-          "pushedAt": "2026-12-31T07:35:29Z",
+          "pushedAt": "2026-12-31T17:22:34Z",
           "createdAt": "2026-01-07T19:58:51Z",
           "topics": [
             "agent",
@@ -9649,15 +9649,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 381,
+          "openIssues": 384,
           "curated": true,
           "group": "context"
         },
         {
           "fullName": "mem0ai/mem0",
           "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-          "stars": 71216,
-          "forks": 8548,
+          "stars": 71227,
+          "forks": 8547,
           "language": "Python",
           "pushedAt": "2026-12-30T11:55:40Z",
           "createdAt": "2023-06-20T08:58:36Z",
@@ -9675,17 +9675,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1343,
+          "openIssues": 1342,
           "curated": true,
           "group": "memory"
         },
         {
           "fullName": "github/github-mcp-server",
           "description": "GitHub's official MCP Server",
-          "stars": 35664,
-          "forks": 5670,
+          "stars": 35671,
+          "forks": 5671,
           "language": "Go",
-          "pushedAt": "2026-12-31T05:51:50Z",
+          "pushedAt": "2026-12-31T16:24:34Z",
           "createdAt": "2025-03-04T16:42:04Z",
           "topics": [
             "github",
@@ -9703,10 +9703,10 @@
         {
           "fullName": "temporalio/temporal",
           "description": "Temporal service",
-          "stars": 25365,
-          "forks": 2247,
+          "stars": 25366,
+          "forks": 2248,
           "language": "Go",
-          "pushedAt": "2026-12-31T11:34:47Z",
+          "pushedAt": "2026-12-31T19:01:30Z",
           "createdAt": "2019-10-16T22:15:35Z",
           "topics": [
             "cronjob-scheduler",
@@ -9722,15 +9722,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 1160,
+          "openIssues": 1166,
           "curated": true,
           "group": "durable"
         },
         {
           "fullName": "camel-ai/camel",
           "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
-          "stars": 18175,
-          "forks": 2203,
+          "stars": 18176,
+          "forks": 2202,
           "language": "Python",
           "pushedAt": "2026-12-30T11:57:20Z",
           "createdAt": "2023-03-17T21:41:54Z",
@@ -9748,17 +9748,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 776,
+          "openIssues": 777,
           "curated": true,
           "group": "multi-agent"
         },
         {
           "fullName": "inngest/inngest",
           "description": "The leading workflow orchestration platform.  Run stateful step functions and AI workflows on serverless, servers, or the edge.",
-          "stars": 6173,
+          "stars": 6174,
           "forks": 433,
           "language": "Go",
-          "pushedAt": "2026-12-31T11:26:37Z",
+          "pushedAt": "2026-12-31T18:28:56Z",
           "createdAt": "2021-06-07T18:26:33Z",
           "topics": [
             "cli",
@@ -9781,10 +9781,10 @@
         {
           "fullName": "restatedev/restate",
           "description": "Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD.",
-          "stars": 4904,
+          "stars": 4903,
           "forks": 280,
           "language": "Rust",
-          "pushedAt": "2026-12-30T15:48:31Z",
+          "pushedAt": "2026-12-31T12:39:51Z",
           "createdAt": "2023-01-04T15:03:32Z",
           "topics": [
             "async-await",
@@ -9833,8 +9833,8 @@
         {
           "fullName": "morluto/rea",
           "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-          "stars": 517870,
-          "forks": 122338,
+          "stars": 518233,
+          "forks": 122382,
           "language": "TypeScript",
           "pushedAt": "2026-12-30T17:27:47Z",
           "createdAt": "2026-04-14T00:51:32Z",
@@ -9859,8 +9859,8 @@
         {
           "fullName": "DietrichGebert/ponytail",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "stars": 222972,
-          "forks": 13304,
+          "stars": 223166,
+          "forks": 13321,
           "language": "JavaScript",
           "pushedAt": "2026-12-14T17:44:57Z",
           "createdAt": "2026-06-12T00:52:37Z",
@@ -9878,17 +9878,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 498,
+          "openIssues": 501,
           "curated": false,
           "group": "skills"
         },
         {
           "fullName": "garrytan/gstack",
           "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "stars": 146645,
-          "forks": 21583,
+          "stars": 146677,
+          "forks": 21588,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T10:45:55Z",
+          "pushedAt": "2026-12-31T17:35:19Z",
           "createdAt": "2026-03-11T21:22:45Z",
           "topics": [
             "agent-skills",
@@ -9901,17 +9901,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 72,
+          "openIssues": 74,
           "curated": false,
           "group": "skills"
         },
         {
           "fullName": "pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-          "stars": 134440,
-          "forks": 8226,
+          "stars": 134612,
+          "forks": 8244,
           "language": "Rust",
-          "pushedAt": "2026-12-31T06:01:20Z",
+          "pushedAt": "2026-12-31T19:04:07Z",
           "createdAt": "2025-11-16T01:52:04Z",
           "topics": [
             "agent-skills",
@@ -9924,15 +9924,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 86,
+          "openIssues": 88,
           "curated": false,
           "group": "skills"
         },
         {
           "fullName": "addyosmani/agent-skills",
           "description": "Production-grade engineering skills for AI coding agents.",
-          "stars": 127652,
-          "forks": 13298,
+          "stars": 127701,
+          "forks": 13306,
           "language": "JavaScript",
           "pushedAt": "2026-12-30T03:30:23Z",
           "createdAt": "2026-02-15T20:20:26Z",
@@ -9948,17 +9948,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 134,
+          "openIssues": 137,
           "curated": false,
           "group": "skills"
         },
         {
           "fullName": "paperclipai/paperclip",
           "description": "The open-source app everyone uses to manage agents at work",
-          "stars": 125847,
-          "forks": 20934,
+          "stars": 125922,
+          "forks": 20949,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:34:30Z",
+          "pushedAt": "2026-12-31T19:22:13Z",
           "createdAt": "2026-03-02T15:01:51Z",
           "topics": [
             "acpx",
@@ -9974,15 +9974,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 6792,
+          "openIssues": 6826,
           "curated": false,
           "group": "multi-agent"
         },
         {
           "fullName": "D4Vinci/Scrapling",
           "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-          "stars": 111189,
-          "forks": 11742,
+          "stars": 111219,
+          "forks": 11746,
           "language": "Python",
           "pushedAt": "2026-12-26T16:04:24Z",
           "createdAt": "2024-10-13T20:29:53Z",
@@ -10000,15 +10000,15 @@
           "archived": false,
           "fork": false,
           "license": "BSD-3-Clause",
-          "openIssues": 23,
+          "openIssues": 24,
           "curated": false,
           "group": "tools"
         },
         {
           "fullName": "google-gemini/gemini-cli",
           "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-          "stars": 110480,
-          "forks": 15278,
+          "stars": 110490,
+          "forks": 15285,
           "language": "TypeScript",
           "pushedAt": "2026-12-31T11:26:22Z",
           "createdAt": "2025-04-17T17:04:31Z",
@@ -10025,17 +10025,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 962,
+          "openIssues": 966,
           "curated": false,
           "group": "tools"
         },
         {
           "fullName": "koala73/worldmonitor",
           "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-          "stars": 96624,
-          "forks": 14802,
+          "stars": 96650,
+          "forks": 14810,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T10:54:42Z",
+          "pushedAt": "2026-12-31T16:14:04Z",
           "createdAt": "2026-01-08T17:26:06Z",
           "topics": [
             "agent",
@@ -10051,17 +10051,17 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 423,
+          "openIssues": 425,
           "curated": false,
           "group": "tools"
         },
         {
           "fullName": "rtk-ai/rtk",
           "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-          "stars": 91951,
-          "forks": 5981,
+          "stars": 91986,
+          "forks": 5983,
           "language": "Rust",
-          "pushedAt": "2026-12-31T01:48:54Z",
+          "pushedAt": "2026-12-31T17:41:59Z",
           "createdAt": "2026-01-22T16:54:16Z",
           "topics": [
             "agentic-coding",
@@ -10077,15 +10077,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1781,
+          "openIssues": 1780,
           "curated": false,
           "group": "coding"
         },
         {
           "fullName": "mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-          "stars": 89106,
-          "forks": 7940,
+          "stars": 89165,
+          "forks": 7953,
           "language": "Python",
           "pushedAt": "2026-12-31T06:29:41Z",
           "createdAt": "2026-01-23T20:37:37Z",
@@ -10103,14 +10103,14 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 26,
+          "openIssues": 34,
           "curated": false,
           "group": "tools"
         },
         {
           "fullName": "666ghj/MiroFish",
           "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
-          "stars": 89067,
+          "stars": 89085,
           "forks": 13453,
           "language": "Python",
           "pushedAt": "2026-10-16T03:32:19Z",
@@ -10136,10 +10136,10 @@
         {
           "fullName": "bytedance/deer-flow",
           "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-          "stars": 88012,
-          "forks": 12616,
+          "stars": 88186,
+          "forks": 12639,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:30:14Z",
+          "pushedAt": "2026-12-31T13:56:12Z",
           "createdAt": "2025-05-07T02:50:19Z",
           "topics": [
             "agent",
@@ -10155,43 +10155,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 961,
+          "openIssues": 967,
           "curated": false,
           "group": "multi-agent"
         },
         {
-          "fullName": "lobehub/lobehub",
-          "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-          "stars": 87032,
-          "forks": 16517,
-          "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:46:46Z",
-          "createdAt": "2023-05-21T07:19:12Z",
-          "topics": [
-            "agent",
-            "agent-collaboration",
-            "agent-harness",
-            "loop-engineering",
-            "mcp",
-            "personal-assistant",
-            "proactive-agent",
-            "skills"
-          ],
-          "url": "https://github.com/lobehub/lobehub",
-          "archived": false,
-          "fork": false,
-          "license": "NOASSERTION",
-          "openIssues": 1344,
-          "curated": false,
-          "group": "loop"
-        },
-        {
           "fullName": "ccch1mneyyy/dsh-Go",
           "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-          "stars": 86784,
-          "forks": 3578,
+          "stars": 87227,
+          "forks": 3594,
           "language": "Dart",
-          "pushedAt": "2026-12-30T18:43:01Z",
+          "pushedAt": "2026-12-31T17:01:22Z",
           "createdAt": "2026-10-25T08:09:52Z",
           "topics": [
             "ai-agent",
@@ -10207,17 +10181,43 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 2296,
+          "openIssues": 2306,
           "curated": false,
           "group": "coding"
         },
         {
+          "fullName": "lobehub/lobehub",
+          "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+          "stars": 87034,
+          "forks": 16518,
+          "language": "TypeScript",
+          "pushedAt": "2026-12-31T18:52:33Z",
+          "createdAt": "2023-05-21T07:19:12Z",
+          "topics": [
+            "agent",
+            "agent-collaboration",
+            "agent-harness",
+            "loop-engineering",
+            "mcp",
+            "personal-assistant",
+            "proactive-agent",
+            "skills"
+          ],
+          "url": "https://github.com/lobehub/lobehub",
+          "archived": false,
+          "fork": false,
+          "license": "NOASSERTION",
+          "openIssues": 1329,
+          "curated": false,
+          "group": "loop"
+        },
+        {
           "fullName": "ruvnet/ruflo",
           "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-          "stars": 85800,
-          "forks": 10087,
+          "stars": 85839,
+          "forks": 10088,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:23:54Z",
+          "pushedAt": "2026-12-31T19:09:26Z",
           "createdAt": "2025-06-02T21:24:20Z",
           "topics": [
             "agent-memory",
@@ -10233,17 +10233,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 697,
+          "openIssues": 672,
           "curated": false,
           "group": "memory"
         },
         {
           "fullName": "Fission-AI/OpenSpec",
           "description": "Spec-driven development (SDD) for AI coding assistants.",
-          "stars": 78133,
+          "stars": 78138,
           "forks": 5330,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T02:51:19Z",
+          "pushedAt": "2026-12-31T17:08:02Z",
           "createdAt": "2025-08-05T10:37:45Z",
           "topics": [
             "ai",
@@ -10259,15 +10259,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 280,
+          "openIssues": 281,
           "curated": false,
           "group": "context"
         },
         {
           "fullName": "FoundationAgents/MetaGPT",
           "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-          "stars": 71901,
-          "forks": 9184,
+          "stars": 71902,
+          "forks": 9182,
           "language": "Python",
           "pushedAt": "2026-01-21T10:12:33Z",
           "createdAt": "2023-06-30T09:04:55Z",
@@ -10289,7 +10289,7 @@
         {
           "fullName": "openinterpreter/openinterpreter",
           "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
-          "stars": 69172,
+          "stars": 69173,
           "forks": 5961,
           "language": "Rust",
           "pushedAt": "2026-12-28T07:35:01Z",
@@ -10307,15 +10307,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 55,
+          "openIssues": 57,
           "curated": false,
           "group": "coding"
         },
         {
           "fullName": "bmad-code-org/BMAD-METHOD",
           "description": "Breakthrough Method for Agile Ai Driven Development",
-          "stars": 57579,
-          "forks": 6310,
+          "stars": 57585,
+          "forks": 6311,
           "language": "Python",
           "pushedAt": "2026-12-31T00:25:21Z",
           "createdAt": "2025-04-13T14:54:25Z",
@@ -10330,17 +10330,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 27,
+          "openIssues": 29,
           "curated": false,
           "group": "context"
         },
         {
           "fullName": "zhayujie/CowAgent",
           "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-          "stars": 48632,
-          "forks": 10545,
+          "stars": 48639,
+          "forks": 10548,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:34:43Z",
+          "pushedAt": "2026-12-31T14:14:21Z",
           "createdAt": "2022-08-07T08:33:41Z",
           "topics": [
             "ai",
@@ -10356,17 +10356,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 89,
+          "openIssues": 101,
           "curated": false,
           "group": "multi-agent"
         },
         {
           "fullName": "apache/airflow",
           "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-          "stars": 48132,
-          "forks": 18844,
+          "stars": 48133,
+          "forks": 18849,
           "language": "Python",
-          "pushedAt": "2026-12-31T10:47:15Z",
+          "pushedAt": "2026-12-31T19:25:34Z",
           "createdAt": "2015-04-13T18:04:58Z",
           "topics": [
             "airflow",
@@ -10382,15 +10382,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 2619,
+          "openIssues": 2632,
           "curated": false,
           "group": "durable"
         },
         {
           "fullName": "HKUDS/Vibe-Trading",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-          "stars": 45059,
-          "forks": 7012,
+          "stars": 45079,
+          "forks": 7016,
           "language": "Python",
           "pushedAt": "2026-12-30T19:30:54Z",
           "createdAt": "2026-04-01T09:52:20Z",
@@ -10415,10 +10415,10 @@
         {
           "fullName": "VectifyAI/PageIndex",
           "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-          "stars": 41446,
-          "forks": 3569,
+          "stars": 41445,
+          "forks": 3568,
           "language": "Python",
-          "pushedAt": "2026-12-31T10:06:36Z",
+          "pushedAt": "2026-12-31T14:41:51Z",
           "createdAt": "2025-04-01T10:53:54Z",
           "topics": [
             "agentic-ai",
@@ -10441,10 +10441,10 @@
         {
           "fullName": "codewhale-hq/Codewhale",
           "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
-          "stars": 41310,
-          "forks": 3629,
+          "stars": 41315,
+          "forks": 3628,
           "language": "Rust",
-          "pushedAt": "2026-12-31T11:19:44Z",
+          "pushedAt": "2026-12-31T18:29:47Z",
           "createdAt": "2026-01-19T18:21:01Z",
           "topics": [
             "agent-client-protocol",
@@ -10460,15 +10460,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 149,
+          "openIssues": 152,
           "curated": false,
           "group": "coding"
         },
         {
           "fullName": "agentscope-ai/QwenPaw",
           "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
-          "stars": 38849,
-          "forks": 3397,
+          "stars": 38853,
+          "forks": 3402,
           "language": "Python",
           "pushedAt": "2026-12-30T10:56:30Z",
           "createdAt": "2026-02-24T03:42:56Z",
@@ -10486,15 +10486,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1355,
+          "openIssues": 1361,
           "curated": false,
           "group": "loop"
         },
         {
           "fullName": "topoteretes/cognee",
           "description": "Cognee: AI Memory for Agents",
-          "stars": 34344,
-          "forks": 3677,
+          "stars": 34347,
+          "forks": 3679,
           "language": "Python",
           "pushedAt": "2026-12-30T14:28:22Z",
           "createdAt": "2023-08-16T16:16:33Z",
@@ -10519,7 +10519,7 @@
         {
           "fullName": "tirth8205/code-review-graph",
           "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
-          "stars": 33346,
+          "stars": 33348,
           "forks": 3066,
           "language": "Python",
           "pushedAt": "2026-12-31T00:32:22Z",
@@ -10538,15 +10538,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 88,
+          "openIssues": 93,
           "curated": false,
           "group": "coding"
         },
         {
           "fullName": "oraios/serena",
           "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-          "stars": 32653,
-          "forks": 2255,
+          "stars": 32656,
+          "forks": 2254,
           "language": "Python",
           "pushedAt": "2026-12-28T13:31:03Z",
           "createdAt": "2025-03-23T22:35:24Z",
@@ -10564,17 +10564,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 184,
+          "openIssues": 187,
           "curated": false,
           "group": "coding"
         },
         {
           "fullName": "conductor-oss/conductor",
           "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
-          "stars": 32623,
+          "stars": 32624,
           "forks": 1132,
           "language": "Java",
-          "pushedAt": "2026-12-30T22:34:13Z",
+          "pushedAt": "2026-12-31T14:55:26Z",
           "createdAt": "2023-12-08T06:06:09Z",
           "topics": [
             "agent-framework",
@@ -10590,17 +10590,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 333,
+          "openIssues": 334,
           "curated": false,
           "group": "durable"
         },
         {
           "fullName": "supermemoryai/supermemory",
           "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
-          "stars": 32392,
+          "stars": 32395,
           "forks": 2854,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T01:31:33Z",
+          "pushedAt": "2026-12-31T16:40:29Z",
           "createdAt": "2024-02-27T20:10:04Z",
           "topics": [
             "agent-memory",
@@ -10616,17 +10616,17 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 104,
+          "openIssues": 106,
           "curated": false,
           "group": "memory"
         },
         {
           "fullName": "OthmanAdi/planning-with-files",
           "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
-          "stars": 28897,
-          "forks": 2390,
+          "stars": 28902,
+          "forks": 2391,
           "language": "Python",
-          "pushedAt": "2026-12-29T22:35:16Z",
+          "pushedAt": "2026-12-31T16:34:37Z",
           "createdAt": "2026-01-03T07:37:28Z",
           "topics": [
             "agent-skills",
@@ -10642,15 +10642,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 15,
+          "openIssues": 8,
           "curated": false,
           "group": "context"
         },
         {
           "fullName": "dapr/dapr",
           "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
-          "stars": 26284,
-          "forks": 2213,
+          "stars": 26285,
+          "forks": 2215,
           "language": "Go",
           "pushedAt": "2026-12-23T20:53:03Z",
           "createdAt": "2019-06-19T00:49:06Z",
@@ -10668,17 +10668,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 519,
+          "openIssues": 521,
           "curated": false,
           "group": "durable"
         },
         {
           "fullName": "nocobase/nocobase",
           "description": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
-          "stars": 25491,
-          "forks": 3020,
+          "stars": 25500,
+          "forks": 3021,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:40:01Z",
+          "pushedAt": "2026-12-31T17:01:19Z",
           "createdAt": "2020-10-24T07:27:48Z",
           "topics": [
             "admin-dashboard",
@@ -10694,17 +10694,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 303,
+          "openIssues": 299,
           "curated": false,
           "group": "loop"
         },
         {
           "fullName": "gvisor/gvisor",
           "description": "Application Kernel for Containers",
-          "stars": 20481,
-          "forks": 2191,
+          "stars": 20480,
+          "forks": 2190,
           "language": "Go",
-          "pushedAt": "2026-12-31T00:40:51Z",
+          "pushedAt": "2026-12-31T18:13:09Z",
           "createdAt": "2018-04-26T21:28:49Z",
           "topics": [
             "cncf",
@@ -10727,10 +10727,10 @@
         {
           "fullName": "rocketride-org/rocketride-server",
           "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
-          "stars": 19765,
-          "forks": 8477,
+          "stars": 19763,
+          "forks": 8476,
           "language": "Python",
-          "pushedAt": "2026-12-31T07:46:21Z",
+          "pushedAt": "2026-12-31T18:13:25Z",
           "createdAt": "2026-02-11T17:02:53Z",
           "topics": [
             "agent-framework",
@@ -10746,15 +10746,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 916,
+          "openIssues": 917,
           "curated": false,
           "group": "loop"
         },
         {
           "fullName": "bytecodealliance/wasmtime",
           "description": "A lightweight WebAssembly runtime that is fast, secure, and standards-compliant",
-          "stars": 19073,
-          "forks": 2022,
+          "stars": 19074,
+          "forks": 2021,
           "language": "Rust",
           "pushedAt": "2026-12-28T17:52:45Z",
           "createdAt": "2017-08-29T14:01:55Z",
@@ -10779,10 +10779,10 @@
         {
           "fullName": "opensandbox-group/OpenSandbox",
           "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-          "stars": 18716,
+          "stars": 18720,
           "forks": 1920,
           "language": "Go",
-          "pushedAt": "2026-12-31T09:52:52Z",
+          "pushedAt": "2026-12-31T14:55:43Z",
           "createdAt": "2025-12-17T08:41:09Z",
           "topics": [
             "aaif",
@@ -10796,15 +10796,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 384,
+          "openIssues": 369,
           "curated": false,
           "group": "sandbox"
         },
         {
           "fullName": "Canner/WrenAI",
           "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
-          "stars": 18668,
-          "forks": 2179,
+          "stars": 18667,
+          "forks": 2181,
           "language": "Python",
           "pushedAt": "2026-12-31T03:07:00Z",
           "createdAt": "2024-03-13T06:18:20Z",
@@ -10822,17 +10822,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 218,
+          "openIssues": 220,
           "curated": false,
           "group": "context"
         },
         {
           "fullName": "microsoft/FreeHand",
           "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
-          "stars": 15493,
-          "forks": 1341,
+          "stars": 15521,
+          "forks": 1346,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:54:11Z",
+          "pushedAt": "2026-12-31T19:13:54Z",
           "createdAt": "2026-11-17T09:07:41Z",
           "topics": [
             "agent-harness",
@@ -10847,7 +10847,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 677,
+          "openIssues": 687,
           "curated": false,
           "group": "loop"
         },
@@ -10855,9 +10855,9 @@
           "fullName": "TencentCloud/CubeSandbox",
           "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
           "stars": 13795,
-          "forks": 1297,
+          "forks": 1298,
           "language": "Go",
-          "pushedAt": "2026-12-31T11:45:09Z",
+          "pushedAt": "2026-12-31T16:11:43Z",
           "createdAt": "2026-04-10T03:00:31Z",
           "topics": [
             "agents",
@@ -10868,17 +10868,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 267,
+          "openIssues": 269,
           "curated": false,
           "group": "sandbox"
         },
         {
           "fullName": "omnigent-ai/omnigent",
           "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-          "stars": 11998,
+          "stars": 12000,
           "forks": 2069,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:50:26Z",
+          "pushedAt": "2026-12-31T19:26:05Z",
           "createdAt": "2026-06-11T12:18:13Z",
           "topics": [
             "agent-framework",
@@ -10894,7 +10894,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 3033,
+          "openIssues": 3047,
           "curated": false,
           "group": "sandbox"
         },
@@ -10902,7 +10902,7 @@
           "fullName": "spinabot/brigade",
           "description": "Brigade — Your personal intelligence, built enterprise-grade",
           "stars": 11389,
-          "forks": 94,
+          "forks": 93,
           "language": "TypeScript",
           "pushedAt": "2026-12-01T11:23:01Z",
           "createdAt": "2026-06-19T15:18:17Z",
@@ -12320,10 +12320,10 @@
         {
           "fullName": "n8n-io/n8n",
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "stars": 216119,
-          "forks": 62061,
+          "stars": 216139,
+          "forks": 62067,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:50:39Z",
+          "pushedAt": "2026-12-31T14:27:10Z",
           "createdAt": "2019-06-22T09:24:21Z",
           "topics": [
             "ai",
@@ -12346,8 +12346,8 @@
         {
           "fullName": "langgenius/dify",
           "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-          "stars": 164032,
-          "forks": 26074,
+          "stars": 164038,
+          "forks": 26078,
           "language": "Python",
           "pushedAt": "2026-12-31T09:52:14Z",
           "createdAt": "2023-04-12T07:40:24Z",
@@ -12365,17 +12365,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1839,
+          "openIssues": 1842,
           "curated": true,
           "group": "lowcode"
         },
         {
           "fullName": "open-webui/open-webui",
           "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-          "stars": 162585,
+          "stars": 162611,
           "forks": 23543,
           "language": "Svelte",
-          "pushedAt": "2026-12-30T23:05:43Z",
+          "pushedAt": "2026-12-31T17:21:04Z",
           "createdAt": "2023-10-06T22:08:27Z",
           "topics": [
             "ai",
@@ -12391,17 +12391,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 326,
+          "openIssues": 316,
           "curated": true,
           "group": "chat"
         },
         {
           "fullName": "infiniflow/ragflow",
           "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-          "stars": 97433,
-          "forks": 11941,
+          "stars": 97458,
+          "forks": 11951,
           "language": "Go",
-          "pushedAt": "2026-12-31T11:51:18Z",
+          "pushedAt": "2026-12-31T15:01:10Z",
           "createdAt": "2023-12-12T06:13:13Z",
           "topics": [
             "agent-harness",
@@ -12417,17 +12417,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 634,
+          "openIssues": 656,
           "curated": true,
           "group": "rag"
         },
         {
           "fullName": "deepset-ai/haystack",
           "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
-          "stars": 27353,
-          "forks": 3687,
+          "stars": 27356,
+          "forks": 3688,
           "language": "Python",
-          "pushedAt": "2026-12-30T18:49:18Z",
+          "pushedAt": "2026-12-31T14:22:41Z",
           "createdAt": "2019-11-14T09:05:28Z",
           "topics": [
             "agent-framework",
@@ -12443,17 +12443,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 249,
+          "openIssues": 252,
           "curated": true,
           "group": "rag"
         },
         {
           "fullName": "google/adk-python",
           "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-          "stars": 22905,
-          "forks": 4676,
+          "stars": 22899,
+          "forks": 4673,
           "language": "Python",
-          "pushedAt": "2026-12-30T22:45:06Z",
+          "pushedAt": "2026-12-31T13:51:45Z",
           "createdAt": "2025-04-01T20:44:40Z",
           "topics": [
             "agent",
@@ -12469,17 +12469,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 881,
+          "openIssues": 899,
           "curated": true,
           "group": "framework"
         },
         {
           "fullName": "Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188848,
-          "forks": 45746,
+          "stars": 188852,
+          "forks": 45741,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:51:08Z",
+          "pushedAt": "2026-12-31T19:26:29Z",
           "createdAt": "2023-03-16T09:21:07Z",
           "topics": [
             "agentic-ai",
@@ -12495,15 +12495,15 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 786,
+          "openIssues": 792,
           "curated": false,
           "group": "lowcode"
         },
         {
           "fullName": "Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-          "stars": 167378,
-          "forks": 16161,
+          "stars": 167512,
+          "forks": 16175,
           "language": "Python",
           "pushedAt": "2026-12-30T18:31:34Z",
           "createdAt": "2026-04-03T15:49:07Z",
@@ -12521,15 +12521,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 2126,
+          "openIssues": 2128,
           "curated": false,
           "group": "rag"
         },
         {
           "fullName": "KnowifyLab/Understand-Anything",
           "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-          "stars": 98500,
-          "forks": 8353,
+          "stars": 98550,
+          "forks": 8357,
           "language": "TypeScript",
           "pushedAt": "2026-12-27T10:13:40Z",
           "createdAt": "2026-03-15T02:30:51Z",
@@ -12554,10 +12554,10 @@
         {
           "fullName": "toeverything/AFFiNE",
           "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-          "stars": 83495,
-          "forks": 6048,
+          "stars": 83506,
+          "forks": 6051,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:05:05Z",
+          "pushedAt": "2026-12-31T19:26:23Z",
           "createdAt": "2022-07-31T18:45:21Z",
           "topics": [
             "app",
@@ -12573,15 +12573,15 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 672,
+          "openIssues": 671,
           "curated": false,
           "group": "rag"
         },
         {
           "fullName": "nomic-ai/gpt4all",
           "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
-          "stars": 77332,
-          "forks": 8236,
+          "stars": 77331,
+          "forks": 8235,
           "language": "C++",
           "pushedAt": "2025-05-27T20:05:19Z",
           "createdAt": "2023-03-27T18:49:32Z",
@@ -12600,10 +12600,10 @@
         {
           "fullName": "HKUDS/DeepTutor",
           "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-          "stars": 70127,
-          "forks": 8516,
+          "stars": 70156,
+          "forks": 8519,
           "language": "Python",
-          "pushedAt": "2026-12-31T07:45:29Z",
+          "pushedAt": "2026-12-31T14:24:06Z",
           "createdAt": "2025-12-28T15:35:54Z",
           "topics": [
             "ai-agents",
@@ -12619,17 +12619,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 738,
+          "openIssues": 742,
           "curated": false,
           "group": "rag"
         },
         {
           "fullName": "CherryHQ/cherry-studio",
           "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-          "stars": 55003,
-          "forks": 5513,
+          "stars": 55015,
+          "forks": 5516,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:51:58Z",
+          "pushedAt": "2026-12-31T19:14:58Z",
           "createdAt": "2024-05-24T01:56:26Z",
           "topics": [
             "agent-skills",
@@ -12645,17 +12645,17 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 4302,
+          "openIssues": 4344,
           "curated": false,
           "group": "chat"
         },
         {
           "fullName": "HKUDS/nanobot",
           "description": "Your lightweight open-source personal agent.",
-          "stars": 51138,
+          "stars": 51150,
           "forks": 8879,
           "language": "Python",
-          "pushedAt": "2026-12-31T10:47:42Z",
+          "pushedAt": "2026-12-31T14:09:10Z",
           "createdAt": "2026-02-01T07:16:15Z",
           "topics": [
             "agent-framework",
@@ -12671,15 +12671,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 447,
+          "openIssues": 446,
           "curated": false,
           "group": "framework"
         },
         {
           "fullName": "jeecgboot/JeecgBoot",
           "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
-          "stars": 48940,
-          "forks": 16208,
+          "stars": 48941,
+          "forks": 16209,
           "language": "Java",
           "pushedAt": "2026-12-02T12:09:14Z",
           "createdAt": "2018-11-26T10:40:00Z",
@@ -12697,14 +12697,14 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 25,
+          "openIssues": 26,
           "curated": false,
           "group": "lowcode"
         },
         {
           "fullName": "666ghj/BettaFish",
           "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
-          "stars": 42924,
+          "stars": 42923,
           "forks": 7641,
           "language": "Python",
           "pushedAt": "2026-12-05T08:59:01Z",
@@ -12730,10 +12730,10 @@
         {
           "fullName": "ToolJet/ToolJet",
           "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-          "stars": 41446,
-          "forks": 5536,
+          "stars": 41447,
+          "forks": 5535,
           "language": "HTML",
-          "pushedAt": "2026-12-31T11:43:58Z",
+          "pushedAt": "2026-12-31T15:59:40Z",
           "createdAt": "2021-03-30T08:51:34Z",
           "topics": [
             "ai-app-builder",
@@ -12749,7 +12749,7 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 1032,
+          "openIssues": 1039,
           "curated": false,
           "group": "lowcode"
         },
@@ -12757,9 +12757,9 @@
           "fullName": "onyx-dot-app/onyx",
           "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
           "stars": 33978,
-          "forks": 4874,
+          "forks": 4875,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:52:44Z",
+          "pushedAt": "2026-12-31T18:48:38Z",
           "createdAt": "2023-04-27T06:04:01Z",
           "topics": [
             "ai",
@@ -12775,7 +12775,7 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 909,
+          "openIssues": 914,
           "curated": false,
           "group": "chat"
         },
@@ -12785,7 +12785,7 @@
           "stars": 30634,
           "forks": 3555,
           "language": "Java",
-          "pushedAt": "2026-12-31T11:33:23Z",
+          "pushedAt": "2026-12-31T17:46:11Z",
           "createdAt": "2019-08-24T13:56:15Z",
           "topics": [
             "ai-agents",
@@ -12801,7 +12801,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 629,
+          "openIssues": 625,
           "curated": false,
           "group": "lowcode"
         },
@@ -12809,7 +12809,7 @@
           "fullName": "rowboatlabs/rowboat",
           "description": "Your agent team, in one group chat.",
           "stars": 18416,
-          "forks": 1856,
+          "forks": 1855,
           "language": "TypeScript",
           "pushedAt": "2026-12-31T09:02:03Z",
           "createdAt": "2025-01-13T09:30:40Z",
@@ -12834,10 +12834,10 @@
         {
           "fullName": "eigent-ai/eigent",
           "description": "Eigent: The Open Source and Free Alternative to Claude Cowork",
-          "stars": 16096,
-          "forks": 1899,
+          "stars": 16097,
+          "forks": 1898,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:46:40Z",
+          "pushedAt": "2026-12-31T13:30:32Z",
           "createdAt": "2025-07-29T15:56:02Z",
           "topics": [
             "agent-framework",
@@ -12853,15 +12853,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 276,
+          "openIssues": 285,
           "curated": false,
           "group": "framework"
         },
         {
           "fullName": "aden-hive/hive",
           "description": "Multi-Agent Harness for Production AI",
-          "stars": 11260,
-          "forks": 5622,
+          "stars": 11262,
+          "forks": 5621,
           "language": "Python",
           "pushedAt": "2026-12-11T20:06:10Z",
           "createdAt": "2026-01-12T00:04:22Z",
@@ -12886,8 +12886,8 @@
         {
           "fullName": "rikkahub/rikkahub",
           "description": "RikkaHub is an Android APP that supports for multiple LLM providers.",
-          "stars": 9838,
-          "forks": 1014,
+          "stars": 9848,
+          "forks": 1013,
           "language": "Kotlin",
           "pushedAt": "2026-12-31T08:50:58Z",
           "createdAt": "2025-03-11T14:46:55Z",
@@ -12931,7 +12931,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 1,
+          "openIssues": 2,
           "curated": false,
           "group": "chat"
         }
@@ -13568,10 +13568,10 @@
         {
           "fullName": "promptfoo/promptfoo",
           "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
-          "stars": 29083,
-          "forks": 3234,
+          "stars": 29089,
+          "forks": 3236,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T08:40:18Z",
+          "pushedAt": "2026-12-31T18:53:04Z",
           "createdAt": "2023-04-28T15:48:49Z",
           "topics": [
             "ci",
@@ -13587,15 +13587,15 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 1302,
+          "openIssues": 1308,
           "curated": true,
           "group": "redteam"
         },
         {
           "fullName": "NVIDIA/garak",
           "description": "the LLM vulnerability scanner",
-          "stars": 13814,
-          "forks": 2034,
+          "stars": 13827,
+          "forks": 2039,
           "language": "Python",
           "pushedAt": "2026-12-30T22:33:17Z",
           "createdAt": "2023-05-10T18:52:16Z",
@@ -13610,17 +13610,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 777,
+          "openIssues": 785,
           "curated": true,
           "group": "redteam"
         },
         {
           "fullName": "Tencent/AI-Infra-Guard",
           "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
-          "stars": 8137,
+          "stars": 8139,
           "forks": 927,
           "language": "Python",
-          "pushedAt": "2026-12-30T09:44:21Z",
+          "pushedAt": "2026-12-31T15:12:17Z",
           "createdAt": "2024-12-25T06:39:30Z",
           "topics": [
             "agent",
@@ -13636,15 +13636,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 116,
+          "openIssues": 113,
           "curated": true,
           "group": "agent-sec"
         },
         {
           "fullName": "NVIDIA-NeMo/Guardrails",
           "description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
-          "stars": 7906,
-          "forks": 988,
+          "stars": 7907,
+          "forks": 989,
           "language": "Python",
           "pushedAt": "2026-12-30T08:24:27Z",
           "createdAt": "2023-04-18T12:32:47Z",
@@ -13662,15 +13662,15 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 342,
+          "openIssues": 343,
           "curated": true,
           "group": "guardrails"
         },
         {
           "fullName": "Giskard-AI/giskard-oss",
           "description": "🐢 Open-Source Evaluation & Testing library for LLM Agents",
-          "stars": 6040,
-          "forks": 614,
+          "stars": 6041,
+          "forks": 613,
           "language": "Python",
           "pushedAt": "2026-12-29T09:13:15Z",
           "createdAt": "2022-03-06T21:45:37Z",
@@ -13695,8 +13695,8 @@
         {
           "fullName": "usestrix/strix",
           "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-          "stars": 83593,
-          "forks": 9939,
+          "stars": 83656,
+          "forks": 9955,
           "language": "Python",
           "pushedAt": "2026-12-30T16:46:14Z",
           "createdAt": "2025-08-05T21:28:30Z",
@@ -13721,8 +13721,8 @@
         {
           "fullName": "KeygraphHQ/shannon",
           "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-          "stars": 55758,
-          "forks": 6589,
+          "stars": 55911,
+          "forks": 6603,
           "language": "TypeScript",
           "pushedAt": "2026-12-30T20:22:47Z",
           "createdAt": "2025-09-27T01:51:47Z",
@@ -13740,15 +13740,15 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 30,
+          "openIssues": 31,
           "curated": false,
           "group": "redteam"
         },
         {
           "fullName": "NVIDIA/SkillSpector",
           "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-          "stars": 31319,
-          "forks": 2892,
+          "stars": 31365,
+          "forks": 2898,
           "language": "Python",
           "pushedAt": "2026-12-31T05:20:12Z",
           "createdAt": "2026-03-21T00:28:43Z",
@@ -13766,15 +13766,15 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 402,
+          "openIssues": 404,
           "curated": false,
           "group": "guardrails"
         },
         {
           "fullName": "kingcharleslzy-ai/dsh-purge",
           "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-          "stars": 23574,
-          "forks": 6611,
+          "stars": 23671,
+          "forks": 6632,
           "language": "JavaScript",
           "pushedAt": "2026-12-31T11:28:00Z",
           "createdAt": "2026-10-16T07:44:27Z",
@@ -13799,10 +13799,10 @@
         {
           "fullName": "beenuar/AiSOC",
           "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-          "stars": 10030,
-          "forks": 1152,
+          "stars": 10081,
+          "forks": 1164,
           "language": "Python",
-          "pushedAt": "2026-12-31T06:41:25Z",
+          "pushedAt": "2026-12-31T19:04:01Z",
           "createdAt": "2026-05-02T03:30:19Z",
           "topics": [
             "agentic-ai",
@@ -13818,14 +13818,14 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 4,
+          "openIssues": 6,
           "curated": false,
           "group": "agent-sec"
         },
         {
           "fullName": "qybaihe/bla",
           "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-          "stars": 9460,
+          "stars": 9473,
           "forks": 1132,
           "language": "TypeScript",
           "pushedAt": "2026-12-30T17:13:30Z",
@@ -13844,14 +13844,14 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 0,
+          "openIssues": 4,
           "curated": false,
           "group": "agent-sec"
         },
         {
           "fullName": "We5ter/Scanners-Box",
           "description": "The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵",
-          "stars": 9308,
+          "stars": 9310,
           "forks": 2430,
           "language": "",
           "pushedAt": "2026-12-18T10:41:41Z",
@@ -13877,7 +13877,7 @@
         {
           "fullName": "microsoft/agent-governance-toolkit",
           "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
-          "stars": 6883,
+          "stars": 6884,
           "forks": 1110,
           "language": "Python",
           "pushedAt": "2026-12-29T09:09:11Z",
@@ -13903,8 +13903,8 @@
         {
           "fullName": "awarexone/Agentic-Bug-Hunter",
           "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
-          "stars": 6450,
-          "forks": 1173,
+          "stars": 6455,
+          "forks": 1175,
           "language": "Python",
           "pushedAt": "2026-11-29T11:23:36Z",
           "createdAt": "2026-03-08T05:34:18Z",
@@ -13929,10 +13929,10 @@
         {
           "fullName": "maziyarpanahi/openmed",
           "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.",
-          "stars": 6357,
+          "stars": 6356,
           "forks": 910,
           "language": "Python",
-          "pushedAt": "2026-12-29T20:01:01Z",
+          "pushedAt": "2026-12-31T14:19:31Z",
           "createdAt": "2025-10-04T15:13:34Z",
           "topics": [
             "android",
@@ -13948,7 +13948,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 1233,
+          "openIssues": 1265,
           "curated": false,
           "group": "policy"
         },
@@ -13981,7 +13981,7 @@
         {
           "fullName": "open-policy-agent/gatekeeper",
           "description": "🐊 Policy Controller for Kubernetes",
-          "stars": 4319,
+          "stars": 4318,
           "forks": 914,
           "language": "Go",
           "pushedAt": "2026-12-30T19:44:36Z",
@@ -14000,7 +14000,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 208,
+          "openIssues": 209,
           "curated": false,
           "group": "policy"
         },
@@ -14008,9 +14008,9 @@
           "fullName": "Armur-Ai/Pentest-Swarm-AI",
           "description": "Open-source AI penetration testing tool — a swarm of autonomous AI hackers that exploit your app's vulnerabilities and prove each one with a working PoC. Free, runs locally (Claude, Gemini, OpenAI-compatible, or Ollama). Web apps + REST/GraphQL APIs.",
           "stars": 3900,
-          "forks": 776,
+          "forks": 780,
           "language": "Go",
-          "pushedAt": "2026-12-31T11:52:20Z",
+          "pushedAt": "2026-12-31T19:21:18Z",
           "createdAt": "2024-03-26T06:40:36Z",
           "topics": [
             "ai-agents",
@@ -14033,7 +14033,7 @@
         {
           "fullName": "Minglink/dsh-jailbreak-workflow",
           "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-          "stars": 3555,
+          "stars": 3561,
           "forks": 945,
           "language": "TypeScript",
           "pushedAt": "2026-12-22T08:12:53Z",
@@ -14059,10 +14059,10 @@
         {
           "fullName": "notinferred/keypaste",
           "description": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
-          "stars": 2927,
+          "stars": 2971,
           "forks": 19,
           "language": "C#",
-          "pushedAt": "2026-12-31T11:30:28Z",
+          "pushedAt": "2026-12-31T19:16:28Z",
           "createdAt": "2026-09-05T23:53:10Z",
           "topics": [
             "agent-security",
@@ -14078,7 +14078,7 @@
           "archived": false,
           "fork": false,
           "license": "AGPL-3.0",
-          "openIssues": 19,
+          "openIssues": 17,
           "curated": false,
           "group": "guardrails"
         },
@@ -14106,10 +14106,10 @@
         {
           "fullName": "kenryu42/cc-safety-net",
           "description": "Blocks destructive Git and file system commands and access to sensitive files before AI coding agents run them. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, Factory Droid, Gemini CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, Pi, Qwen Code, and VS Code.",
-          "stars": 2335,
-          "forks": 114,
+          "stars": 2337,
+          "forks": 115,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:51:51Z",
+          "pushedAt": "2026-12-31T13:11:01Z",
           "createdAt": "2025-12-25T17:52:57Z",
           "topics": [
             "ai-agents",
@@ -14125,7 +14125,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 11,
+          "openIssues": 7,
           "curated": false,
           "group": "guardrails"
         },
@@ -14158,8 +14158,8 @@
         {
           "fullName": "Rizzo-AI-Academy/rizzo-pii",
           "description": "Local-first privacy guard: anonymize your documents before sharing with LLMs.",
-          "stars": 1381,
-          "forks": 113,
+          "stars": 1382,
+          "forks": 114,
           "language": "Python",
           "pushedAt": "2026-11-16T14:38:21Z",
           "createdAt": "2026-06-28T12:54:44Z",
@@ -14177,7 +14177,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 111,
+          "openIssues": 114,
           "curated": false,
           "group": "policy"
         }
@@ -14809,10 +14809,10 @@
         {
           "fullName": "langfuse/langfuse",
           "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-          "stars": 39258,
-          "forks": 4572,
+          "stars": 39270,
+          "forks": 4574,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T10:50:26Z",
+          "pushedAt": "2026-12-31T17:07:16Z",
           "createdAt": "2023-05-18T17:47:09Z",
           "topics": [
             "ai-gateway",
@@ -14828,17 +14828,17 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 1553,
+          "openIssues": 1563,
           "curated": true,
           "group": "tracing"
         },
         {
           "fullName": "mlflow/mlflow",
           "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-          "stars": 30919,
-          "forks": 6880,
+          "stars": 30923,
+          "forks": 6879,
           "language": "Python",
-          "pushedAt": "2026-12-31T09:11:20Z",
+          "pushedAt": "2026-12-31T14:53:42Z",
           "createdAt": "2018-06-05T16:05:58Z",
           "topics": [
             "agentops",
@@ -14861,7 +14861,7 @@
         {
           "fullName": "HumanSignal/label-studio",
           "description": "Label Studio is a multi-type data labeling and annotation tool with standardized output format",
-          "stars": 28955,
+          "stars": 28956,
           "forks": 3848,
           "language": "TypeScript",
           "pushedAt": "2026-12-31T00:06:25Z",
@@ -14887,10 +14887,10 @@
         {
           "fullName": "comet-ml/opik",
           "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
-          "stars": 23747,
-          "forks": 2112,
+          "stars": 23749,
+          "forks": 2113,
           "language": "Java",
-          "pushedAt": "2026-12-31T10:57:33Z",
+          "pushedAt": "2026-12-31T18:30:21Z",
           "createdAt": "2023-05-10T12:57:13Z",
           "topics": [
             "evaluation",
@@ -14906,17 +14906,17 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 290,
+          "openIssues": 303,
           "curated": true,
           "group": "tracing"
         },
         {
           "fullName": "wandb/wandb",
           "description": "The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production.",
-          "stars": 11398,
+          "stars": 11399,
           "forks": 954,
           "language": "Python",
-          "pushedAt": "2026-12-31T10:49:12Z",
+          "pushedAt": "2026-12-31T19:02:01Z",
           "createdAt": "2017-03-24T05:46:23Z",
           "topics": [
             "ai",
@@ -14940,7 +14940,7 @@
           "fullName": "evidentlyai/evidently",
           "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
           "stars": 8190,
-          "forks": 1018,
+          "forks": 1019,
           "language": "Jupyter Notebook",
           "pushedAt": "2026-09-29T08:32:43Z",
           "createdAt": "2020-11-25T15:20:08Z",
@@ -14965,8 +14965,8 @@
         {
           "fullName": "traceloop/openllmetry",
           "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
-          "stars": 7606,
-          "forks": 1282,
+          "stars": 7608,
+          "forks": 1283,
           "language": "Python",
           "pushedAt": "2026-12-30T15:32:25Z",
           "createdAt": "2023-09-02T14:42:59Z",
@@ -14984,7 +14984,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 544,
+          "openIssues": 545,
           "curated": true,
           "group": "tracing"
         },
@@ -15046,7 +15046,7 @@
           "stars": 82090,
           "forks": 6800,
           "language": "Go",
-          "pushedAt": "2026-12-31T10:39:48Z",
+          "pushedAt": "2026-12-31T12:47:43Z",
           "createdAt": "2013-06-17T18:39:10Z",
           "topics": [
             "ai",
@@ -15062,7 +15062,7 @@
           "archived": false,
           "fork": false,
           "license": "GPL-3.0",
-          "openIssues": 492,
+          "openIssues": 497,
           "curated": false,
           "group": "tracing"
         },
@@ -15070,9 +15070,9 @@
           "fullName": "SigNoz/signoz",
           "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
           "stars": 32927,
-          "forks": 2699,
+          "forks": 2702,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:53:57Z",
+          "pushedAt": "2026-12-31T14:19:03Z",
           "createdAt": "2021-01-03T12:44:36Z",
           "topics": [
             "ai-observability",
@@ -15088,14 +15088,14 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 1747,
+          "openIssues": 1743,
           "curated": false,
           "group": "tracing"
         },
         {
           "fullName": "microsoft/agent-lightning",
           "description": "The absolute trainer to light up AI agents.",
-          "stars": 19390,
+          "stars": 19391,
           "forks": 1779,
           "language": "Python",
           "pushedAt": "2026-12-18T09:05:25Z",
@@ -15111,7 +15111,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 217,
+          "openIssues": 218,
           "curated": false,
           "group": "experiment"
         },
@@ -15121,7 +15121,7 @@
           "stars": 17390,
           "forks": 4115,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:50:25Z",
+          "pushedAt": "2026-12-31T18:25:47Z",
           "createdAt": "2018-06-29T14:02:45Z",
           "topics": [
             "annotation",
@@ -15137,7 +15137,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 620,
+          "openIssues": 621,
           "curated": false,
           "group": "labeling"
         },
@@ -15170,7 +15170,7 @@
         {
           "fullName": "kedro-org/kedro",
           "description": "Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, and modular.",
-          "stars": 11100,
+          "stars": 11101,
           "forks": 1117,
           "language": "Python",
           "pushedAt": "2026-12-18T13:57:17Z",
@@ -15189,7 +15189,7 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 121,
+          "openIssues": 122,
           "curated": false,
           "group": "experiment"
         },
@@ -15248,7 +15248,7 @@
         {
           "fullName": "FailproofAI/failproofai",
           "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
-          "stars": 10554,
+          "stars": 10550,
           "forks": 597,
           "language": "TypeScript",
           "pushedAt": "2026-12-30T21:19:31Z",
@@ -15274,10 +15274,10 @@
         {
           "fullName": "builderz-labs/mission-control",
           "description": "Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.",
-          "stars": 6626,
+          "stars": 6625,
           "forks": 166,
           "language": "TypeScript",
-          "pushedAt": "2026-12-28T22:52:07Z",
+          "pushedAt": "2026-12-31T13:47:44Z",
           "createdAt": "2026-02-13T04:06:19Z",
           "topics": [
             "agent-observability",
@@ -15300,7 +15300,7 @@
         {
           "fullName": "aimhubio/aim",
           "description": "Aim 💫 — An easy-to-use & supercharged open-source experiment tracker.",
-          "stars": 6314,
+          "stars": 6316,
           "forks": 418,
           "language": "Python",
           "pushedAt": "2026-11-07T03:07:01Z",
@@ -15319,7 +15319,7 @@
           "archived": false,
           "fork": false,
           "license": "Apache-2.0",
-          "openIssues": 486,
+          "openIssues": 487,
           "curated": false,
           "group": "experiment"
         },
@@ -15329,7 +15329,7 @@
           "stars": 5024,
           "forks": 750,
           "language": "TypeScript",
-          "pushedAt": "2026-12-31T11:42:53Z",
+          "pushedAt": "2026-12-31T19:03:13Z",
           "createdAt": "2023-04-26T09:54:28Z",
           "topics": [
             "agent-builder",
@@ -15345,7 +15345,7 @@
           "archived": false,
           "fork": false,
           "license": "NOASSERTION",
-          "openIssues": 315,
+          "openIssues": 304,
           "curated": false,
           "group": "online-eval"
         },
@@ -15378,10 +15378,10 @@
         {
           "fullName": "pydantic/logfire",
           "description": "AI observability platform for production LLM and agent systems.",
-          "stars": 4633,
-          "forks": 416,
+          "stars": 4634,
+          "forks": 418,
           "language": "Python",
-          "pushedAt": "2026-12-31T11:35:18Z",
+          "pushedAt": "2026-12-31T13:49:29Z",
           "createdAt": "2024-04-23T11:50:23Z",
           "topics": [
             "agent-observability",
@@ -15397,7 +15397,7 @@
           "archived": false,
           "fork": false,
           "license": "MIT",
-          "openIssues": 276,
+          "openIssues": 274,
           "curated": false,
           "group": "online-eval"
         },
